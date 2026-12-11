@@ -62,5 +62,7 @@ blocs:
 
     - [Senteacher](http://www.senteacher.org/) - Selecció de programari educatiu.
 
+    - [Switched Games](https://switchedgames.org/) - Web en anglès amb una col·lecció gratuïta de jocs online per jugar amb un o dos commutadors, amb encercament automàtic.
+
     - [Tobii Dynavox Accessible Games](https://www.tobiidynavox.com/collections/games) - Activitats senzilles per iniciar-se en l''ús d''un ratolí de cap o de mirada.'
 ---
