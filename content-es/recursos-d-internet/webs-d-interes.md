@@ -62,5 +62,7 @@ blocs:
 
     - [Senteacher](http://www.senteacher.org/) - Selección de software educativo.
 
+    - [Switched Games](https://switchedgames.org/) - Web en inglés con una colección gratuita de juegos online para jugar con uno o dos conmutadores, con barrido automático.
+
     - [Tobii Dynavox Accessible Games](https://www.tobiidynavox.com/collections/games) - Actividades sencillas para iniciarse en el uso de un ratón de cabeza o de mirada.'
 ---

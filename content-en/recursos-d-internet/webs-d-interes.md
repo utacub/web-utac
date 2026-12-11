@@ -62,5 +62,7 @@ blocs:
 
     - [Senteacher](http://www.senteacher.org/) - A selection of educational software.
 
+    - [Switched Games](https://switchedgames.org/) - A free collection of online games played with one or two switches, with built-in automatic scanning.
+
     - [Tobii Dynavox Accessible Games](https://www.tobiidynavox.com/collections/games) - Simple activities for getting started with a head mouse or eye-gaze mouse.'
 ---
