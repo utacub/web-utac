@@ -19,6 +19,10 @@ blocs:
     alt: 'Mira Arcade screens: menu with 15 games, graffiti wall, penalty kick, brick breaker, colour burst, neon bubbles and road trip'
     enllac: https://utacub.github.io/miraarcade/
     text: '**[Mira Arcade](https://utacub.github.io/miraarcade/)**: 15 games to practise with the eyes, organised in five levels, from discovery to strategy.'
+  - imatge: activitats-ia--miraarcade2.gif
+    alt: 'Mira Arcade 2 screens: the home page, the menu with 15 games and the illustrations of Wild Origami, Late-Night Ramen, Titan Heartbeat, Sunset Dunes, Stow It!, Starfall and Living Scrap'
+    enllac: https://utacub.github.io/miraarcade2/
+    text: '**[Mira Arcade 2](https://utacub.github.io/miraarcade2/)**: 15 games to practise with an eye tracker, designed for teenagers and adults and organised in five levels, from discovery to strategy. It can be played online or installed as an app and works offline.'
   - imatge: activitats-ia--mirastudio.gif
     alt: 'Mira Studio screens: menu with 15 activities, green balcony, live stage, photo booth, food truck, lantern festival, museum detective, hair salon and plate like a chef'
     enllac: https://utacub.github.io/mirastudio/
