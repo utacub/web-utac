@@ -19,6 +19,10 @@ blocs:
     alt: 'Pantalles de Mira Arcade: menú amb 15 jocs, mur de grafit, penal, trenca-maons, esclata colors, bombolles neó i road trip'
     enllac: https://utacub.github.io/miraarcade/
     text: '**[Mira Arcade](https://utacub.github.io/miraarcade/)**: 15 jocs per practicar amb la mirada, organitzats en cinc nivells, de descobrir a estratègia.'
+  - imatge: activitats-ia--miraarcade2.gif
+    alt: 'Pantalles de Mira Arcade 2: la portada, el menú amb 15 jocs i les il·lustracions d''Origami salvatge, Ramen de matinada, Batec de tità, Dunes al capvespre, Estiba!, Pluja d''estels i Ferralla viva'
+    enllac: https://utacub.github.io/miraarcade2/
+    text: '**[Mira Arcade 2](https://utacub.github.io/miraarcade2/)**: 15 jocs per practicar amb el lector ocular, pensats per a adolescents i adults i organitzats en cinc nivells, de descobrir a estratègia. Es pot jugar en línia o instal·lar com a aplicació i funciona sense connexió.'
   - imatge: activitats-ia--mirastudio.gif
     alt: 'Pantalles de Mira Studio: menú amb 15 activitats, balcó verd, escenari en directe, cabina de fotos, food truck, festival de fanalets, detectiu de museu, perruqueria i emplata com un xef'
     enllac: https://utacub.github.io/mirastudio/
