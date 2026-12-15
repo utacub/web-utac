@@ -13,7 +13,7 @@ blocs:
   - nom: Eunice Martínez Sintes
     text: '*Graduada en Logopèdia i Tècnica Superior en Interpretació de Llengua de Signes. Màster en atenció precoç i en disfàgia orofaríngia. Logopeda CDIAP EDAI Sant Martí.*'
   - nom: Clàudia Serramià Salmerón
-    text: '*Graduada en Logopèdia. Màster en Logopèdia Infantil. Logopeda al CDIAP Fundació Catalana Síndrome de Down.*'
+    text: '*Graduada en Logopèdia. Màster en Logopèdia Infantil. Postgrau en Trastorns del Desenvolupament. Logopeda al CDIAP Fundació Catalana Síndrome de Down.*'
   - nom: Rosa M. Vilaseca Momplet
     text: '*Doctora en Psicologia. Professora Titular a la Universitat de Barcelona, Departament de Cognició, Desenvolupament i Psicologia de l''Educació.*'
   - nom: Fàtima Vega Llobera

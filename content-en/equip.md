@@ -13,7 +13,7 @@ blocs:
   - nom: Eunice Martínez Sintes
     text: '*Degree in Speech and Language Therapy and Higher Technician in Sign Language Interpreting. Master''s in early intervention and in oropharyngeal dysphagia. Speech and language therapist at CDIAP EDAI Sant Martí.*'
   - nom: Clàudia Serramià Salmerón
-    text: '*Degree in Speech and Language Therapy. Master''s in Child Speech and Language Therapy. Speech and language therapist at CDIAP Fundació Catalana Síndrome de Down.*'
+    text: '*Degree in Speech and Language Therapy. Master''s in Child Speech and Language Therapy. Postgraduate qualification in Developmental Disorders. Speech and language therapist at CDIAP Fundació Catalana Síndrome de Down.*'
   - nom: Rosa M. Vilaseca Momplet
     text: '*PhD in Psychology. Senior Lecturer at the Universitat de Barcelona, Departament de Cognició, Desenvolupament i Psicologia de l''Educació.*'
   - nom: Fàtima Vega Llobera
