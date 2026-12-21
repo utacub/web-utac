@@ -1146,6 +1146,7 @@ content:
           - { name: nota_plataformes, label: Aclariment sobre els dispositius (opcional), type: object, fields: [{ name: ca, label: Català, type: string }, { name: es, label: Castellà, type: string }, { name: en, label: Anglès, type: string }] }
           - { name: gratuita, label: És gratuïta, type: boolean }
           - { name: preu, label: Preu, type: object, fields: [{ name: ca, label: Català, type: string }, { name: es, label: Castellà, type: string }, { name: en, label: Anglès, type: string }] }
+          - { name: darrera_versio, label: Darrera versió, type: object, fields: [{ name: data, label: Data (AAAA-MM-DD), type: string }, { name: font, label: Enllaç d'on surt la data, type: string }] }
           - name: valors
             label: Prestacions
             type: object
@@ -1537,6 +1538,13 @@ content:
           - { name: en, label: Anglès, type: string }
       - name: comp_apps
         label: "Comparador d'apps: apps"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_versio
+        label: "Comparador d'apps: Darrera versió"
         type: object
         fields:
           - { name: ca, label: Català, type: string }

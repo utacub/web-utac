@@ -206,3 +206,7 @@ comp_apps:
   ca: apps
   es: apps
   en: apps
+comp_versio:
+  ca: Darrera versió
+  es: Última versión
+  en: Latest version

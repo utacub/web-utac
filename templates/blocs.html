@@ -64,7 +64,7 @@
     <table>
       <caption class="vh">{{ T.comp_titol }}. {{ T.comp_disponibles }}: {{ T['comp_' ~ t] }}</caption>
       <thead><tr>
-        <th scope="col">{{ T.comp_app }}</th><th scope="col">{{ T.comp_dispositius }}</th><th scope="col">{{ T.comp_preu }}</th>
+        <th scope="col">{{ T.comp_app }}</th><th scope="col">{{ T.comp_dispositius }}</th><th scope="col">{{ T.comp_preu }}</th><th scope="col">{{ T.comp_versio }}</th>
         {% for c in APPS.columnes %}<th scope="col">{{ c[lang] or c.ca }}</th>{% endfor %}
       </tr></thead>
       <tbody>
@@ -77,6 +77,7 @@
           </th>
           <td data-nom="{{ T.comp_dispositius }}"><span class="plats">{% for p in a.plataformes or [] %}<span class="plat">{{ PLATAFORMES[p] }}</span> {% endfor %}</span>{% if a.nota_plataformes and a.nota_plataformes[lang] %}<span class="val-nota">{{ a.nota_plataformes[lang] }}</span>{% endif %}</td>
           <td data-nom="{{ T.comp_preu }}">{{ (a.preu or {})[lang] }}</td>
+          {% set dv = a.darrera_versio or {} %}<td{% if not dv.data %} class="cel-pendent"{% endif %} data-nom="{{ T.comp_versio }}">{% if dv.data %}<time datetime="{{ dv.data }}">{% if dv.font %}<a href="{{ link(dv.font) }}">{{ data_llegible(dv.data) }}</a>{% else %}{{ data_llegible(dv.data) }}{% endif %}</time>{% else %}{{ marca_valor({'valor': 'pendent'}) }}{% endif %}</td>
           {% for c in APPS.columnes %}{% set v = valor_app(a, c.id, t) %}<td class="cel-{{ v.valor }}" data-nom="{{ c[lang] or c.ca }}">{{ marca_valor(v) }}</td>{% endfor %}
         </tr>
         {% endfor %}

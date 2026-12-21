@@ -19,6 +19,7 @@ apps:
   plataformes: [iphone, ipad, android, windows, mac, linux]
   gratuita: true
   preu: { ca: Gratuïta, es: Gratuita, en: Free }
+  darrera_versio: { data: '2026-10-21', font: 'https://github.com/asterics/AsTeRICS-Grid/releases' }
   valors:
   - { columna: mil, idioma: tots, valor: si }
   - columna: organitzacio
@@ -46,6 +47,7 @@ apps:
   nota_plataformes: { ca: 'Requereix connexió, excepte la versió d''ordinador', es: 'Requiere conexión, excepto la versión de ordenador', en: 'Needs a connection, except the computer version' }
   gratuita: true
   preu: { ca: Gratuïta, es: Gratuita, en: Free }
+  darrera_versio: { data: '' }
   valors:
   - { columna: mil, idioma: tots, valor: si }
   - columna: organitzacio
@@ -62,54 +64,6 @@ apps:
   fonts:
   - { nom: Joan Pahisa, url: 'http://joanpahisa.com/en/jocomunico/' }
   - { nom: SID-INICO (Universidad de Salamanca), url: 'https://sid-inico.usal.es/?p=256185' }
-- nom: LetMeTalk
-  url: https://apps.apple.com/app/id919990138
-  icona: ''
-  en_catala: true
-  en_castella: true
-  plataformes: [iphone, ipad]
-  nota_plataformes: { ca: Sense actualitzacions des del 2018, es: Sin actualizaciones desde 2018, en: Not updated since 2018 }
-  gratuita: true
-  preu: { ca: Gratuïta, es: Gratuita, en: Free }
-  valors:
-  - { columna: mil, idioma: tots, valor: si }
-  - columna: organitzacio
-    idioma: tots
-    valor: text
-    ca: Els elements s'afegeixen l'un darrere l'altre, amb desplaçament. Mida dels pictogrames a triar entre opcions predeterminades.
-    es: Los elementos se añaden uno tras otro, con desplazamiento. Tamaño de los pictogramas a elegir entre opciones predeterminadas.
-    en: Items are added one after another, with scrolling. Symbol size chosen from preset options.
-  - { columna: conjugacio, idioma: tots, valor: 'no' }
-  - { columna: ocultar, idioma: tots, valor: 'no' }
-  - { columna: teclat, idioma: tots, valor: 'no' }
-  - { columna: prediccio, idioma: tots, valor: 'no' }
-  - { columna: edicio, idioma: tots, valor: text, ca: El mateix dispositiu, es: El propio dispositivo, en: The device itself }
-  fonts:
-  - { nom: App Store, url: 'https://apps.apple.com/app/id919990138' }
-- nom: SymboTalk
-  url: https://www.symbotalk.com/
-  icona: ''
-  en_catala: true
-  en_castella: true
-  plataformes: [iphone, ipad, android, windows]
-  gratuita: true
-  preu: { ca: 'Gratuïta. Exportar i importar vocabularis, 1 € al mes (dada del 2025).', es: 'Gratuita. Exportar e importar vocabularios, 1 € al mes (dato de 2025).', en: 'Free. Exporting and importing vocabularies, €1 a month (2025 figure).' }
-  valors:
-  - { columna: mil, idioma: tots, valor: si }
-  - columna: organitzacio
-    idioma: tots
-    valor: text
-    ca: Graella fixa, amb files i columnes a triar. Cada element manté la posició.
-    es: Cuadrícula fija, con filas y columnas a elegir. Cada elemento mantiene su posición.
-    en: Fixed grid with a choice of rows and columns. Each item keeps its position.
-  - { columna: conjugacio, idioma: tots, valor: 'no' }
-  - { columna: ocultar, idioma: tots, valor: 'no' }
-  - { columna: teclat, idioma: tots, valor: 'no' }
-  - { columna: prediccio, idioma: tots, valor: 'no' }
-  - { columna: edicio, idioma: tots, valor: text, ca: El mateix dispositiu o qualsevol navegador, es: El propio dispositivo o cualquier navegador, en: The device itself or any browser }
-  fonts:
-  - { nom: SymboTalk, url: 'https://www.symbotalk.com/' }
-  - { nom: Fundació TIC Salut i Social, url: 'https://ticsalutsocial.cat/en/app/symbotalk-aac-talker/' }
 - nom: Verbo 2
   url: https://www.eneso.es/shop/3127-verbo-2-multiplataforma-774
   icona: apps-per-a-la-comunicacio--ios-09.webp
@@ -118,6 +72,7 @@ apps:
   plataformes: [iphone, ipad, android, windows, mac, linux]
   gratuita: false
   preu: { ca: 399 € (llicència definitiva). Prova de 30 dies., es: 399 € (licencia definitiva). Prueba de 30 días., en: €399 (permanent licence). 30-day trial. }
+  darrera_versio: { data: '2026-12-17', font: 'https://play.google.com/store/apps/details?id=es.eneso.verbo2' }
   valors:
   - { columna: mil, idioma: tots, valor: si }
   - columna: organitzacio
@@ -143,6 +98,7 @@ apps:
   plataformes: [ipad]
   gratuita: false
   preu: { ca: 'Subscripció mensual d''11,99 € o pagament únic de 299,99 €', es: 'Suscripción mensual de 11,99 € o pago único de 299,99 €', en: 'Monthly subscription of €11.99 or one-off payment of €299.99' }
+  darrera_versio: { data: '2026-11-16', font: 'https://apps.apple.com/app/id1064332378' }
   valors:
   - { columna: mil, idioma: tots, valor: si }
   - columna: organitzacio
@@ -168,6 +124,7 @@ apps:
   plataformes: [ipad, windows]
   gratuita: false
   preu: { ca: 'Gratuïta sense veu. Amb veu a l''iPad, 9,99 € al mes.', es: 'Gratuita sin voz. Con voz en el iPad, 9,99 € al mes.', en: 'Free without speech. With speech on iPad, €9.99 a month.' }
+  darrera_versio: { data: '2026-12-21', font: 'https://apps.apple.com/es/app/td-snap/id1072799231' }
   valors:
   - { columna: mil, idioma: tots, valor: si }
   - columna: organitzacio
@@ -193,6 +150,7 @@ apps:
   plataformes: [iphone, ipad]
   gratuita: false
   preu: { ca: '299,99 € (pagament únic)', es: '299,99 € (pago único)', en: '€299.99 (one-off payment)' }
+  darrera_versio: { data: '2026-10-05', font: 'https://apps.apple.com/es/app/proloquo2go/id308368164' }
   valors:
   - { columna: mil, idioma: tots, valor: si }
   - columna: organitzacio
