@@ -388,3 +388,115 @@ details[open] > summary::after { content: "–"; }
 .fitxa-logo { display: inline-flex; text-decoration: none; align-self: flex-start; align-items: center; min-height: 56px; margin-bottom: .25rem; }
 .fitxa-logo img { display: block; width: auto; height: auto; max-width: 160px; max-height: 56px; }
 .fitxa-logo-sufix { margin-left: .7rem; font-weight: 800; font-size: .95rem; letter-spacing: .08em; color: #17676b; }
+
+/* ---------- Taula comparativa d'apps ---------- */
+.comparativa { --si: #dff1e4; --si-t: #1c5c34; --no: #fdeccb; --no-t: #6b4300; --parcial: #dfeaf7; --parcial-t: #174a86; margin: 2.5rem 0 2rem; }
+.comp-cap { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem 2rem; background: var(--cap-fons); color: var(--cap-tinta); padding: 1rem 1.25rem; border-bottom: 4px solid #f2c230; border-radius: var(--radi) var(--radi) 0 0; }
+.comp-cap h2 { flex: 1 1 18rem; margin: 0; font-size: 1.35rem; color: inherit; text-wrap: balance; }
+.comp-logo { display: none; }
+.comp-idioma { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .8rem; }
+.comp-segments { display: inline-flex; border: 2px solid currentColor; border-radius: var(--radi); overflow: hidden; }
+.comp-segments button { font: inherit; font-weight: 700; min-height: 44px; padding: .35rem 1.1rem; border: 0; background: transparent; color: inherit; cursor: pointer; }
+.comp-segments button:hover { background: rgba(255,255,255,.14); }
+.comp-segments button[aria-pressed="true"] { background: #f2c230; color: #1d2b3a; }
+.comp-segments button:focus-visible { outline-offset: -5px; outline-color: currentColor; box-shadow: none; }
+.comp-eines { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.25rem; padding: .8rem 1.25rem; background: var(--superficie); border: 1px solid var(--linia); border-top: 0; }
+.comp-camp { display: inline-flex; align-items: center; gap: .5rem; }
+.comp-camp select { font: inherit; min-height: 44px; padding: .3rem .6rem; border: 1px solid var(--tinta-suau); border-radius: 6px; background: var(--fons); color: inherit; }
+.comp-check, .comp-tria { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; cursor: pointer; }
+.comparativa input[type="checkbox"] { width: 1.15rem; height: 1.15rem; accent-color: var(--enllac); margin: 0; }
+.comp-ajuda { margin: 0 0 0 auto; font-size: .92rem; color: var(--tinta-suau); }
+.comp-boto { display: inline-flex; align-items: center; gap: .4rem; font: inherit; font-weight: 700; min-height: 44px; padding: .4rem 1rem; border: 2px solid var(--tinta); border-radius: var(--radi); background: var(--fons); color: var(--tinta); cursor: pointer; }
+.comp-boto:hover:not(:disabled) { background: var(--tinta); color: var(--fons); }
+.comp-boto:disabled { border-color: var(--linia); color: var(--tinta-suau); cursor: not-allowed; }
+.comp-boto .ic { width: 1.25em; height: 1.25em; }
+.comp-pdf { background: var(--tinta); color: var(--fons); }
+.comp-pdf:hover:not(:disabled) { background: var(--enllac); border-color: var(--enllac); }
+.comparativa [hidden] { display: none; }
+.comp-sub { margin: 0; padding: .7rem 1.25rem; border: 1px solid var(--linia); border-top: 0; }
+.comparativa.activa .comp-sub { display: none; }
+.comparativa table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: .92rem; line-height: 1.35; border: 1px solid var(--linia); border-top: 0; }
+.comparativa th, .comparativa td { padding: .7rem .55rem; border-bottom: 1px solid var(--linia); vertical-align: middle; text-align: center; }
+.comp-taula thead th { position: sticky; top: 0; z-index: 2; background: var(--fons); border-bottom: 2px solid var(--tinta); font-size: .85rem; line-height: 1.25; vertical-align: bottom; hyphens: auto; }
+.comp-taula tbody tr:last-child > * { border-bottom: 0; }
+.comp-taula tbody th { width: 8.5rem; }
+.comparativa th img, .comp-inicial { display: block; width: 56px; height: 56px; margin: 0 auto .35rem; border-radius: 12px; }
+.comp-inicial { display: grid; place-items: center; background: var(--c, var(--enllac)); color: #fff; font-size: 1.7rem; font-weight: 700; }
+.comparativa th a { font-size: 1rem; }
+.comp-tria { justify-content: center; font-weight: 400; min-height: 36px; font-size: .9rem; }
+.comp-taula td:nth-child(2) { width: 8rem; } .comp-taula td:nth-child(3) { width: 7.5rem; } .comp-taula td.cel-text { font-size: .88rem; }
+.comparativa .cel-si { background: var(--si); color: var(--si-t); }
+.comparativa .cel-no { background: var(--no); color: var(--no-t); }
+.comparativa .cel-parcial { background: var(--parcial); color: var(--parcial-t); }
+.comparativa .cel-pendent { color: var(--tinta-suau); }
+.comp-taula td.cel-si, .comp-taula td.cel-no, .comp-taula td.cel-parcial { border-bottom-color: var(--fons); border-left: 1px solid var(--fons); }
+.val { display: inline-flex; align-items: center; gap: .3rem; font-weight: 700; }
+.val .ic { width: 1.2rem; height: 1.2rem; }
+.cel-pendent .val { font-weight: 400; }
+.val-nota { display: block; font-size: .85rem; line-height: 1.3; }
+.val + .val-nota, .plats + .val-nota { margin-top: .25rem; }
+.plats { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem; }
+.plat { border: 1px solid var(--linia); border-radius: 5px; padding: .05rem .35rem; font-size: .82rem; background: var(--fons); color: var(--tinta); white-space: nowrap; }
+.comp-buit { margin: 0; padding: 1.5rem; text-align: center; border: 1px solid var(--linia); border-top: 0; }
+.comp-dif { margin: 0; padding: .7rem 1.25rem; border: 1px solid var(--linia); border-top: 0; font-size: .92rem; }
+.comp-costat table { table-layout: fixed; font-size: 1rem; }
+.comp-costat tbody th { text-align: left; background: var(--superficie); border-left: 6px solid transparent; }
+.comp-costat tr.difereix > th { border-left-color: #f2c230; }
+.comp-costat td { border-left: 1px solid var(--linia); }
+.comp-peu { display: flex; flex-wrap: wrap; align-items: flex-start; gap: .25rem 2rem; padding: .8rem 0; font-size: .92rem; color: var(--tinta-suau); }
+.comp-peu p { margin: 0; }
+.comp-peu details { flex: 1 1 20rem; }
+.comp-peu summary { display: inline-flex; gap: .4rem; }
+.comp-peu ul { margin: .5rem 0 0; padding-left: 1.1rem; }
+
+/* Pantalles estretes: cada app és una targeta */
+@media screen and (max-width: 1020px) {
+  .comp-ajuda { margin-left: 0; flex-basis: 100%; order: 3; }
+  .comp-obre, .comp-torna { order: 4; }
+  .comp-pdf { order: 5; }
+  .comp-taula table, .comp-taula tbody { display: block; border: 0; }
+  .comp-taula thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .comp-taula tbody { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); padding-top: 1rem; }
+  .comp-taula tbody tr { display: block; border: 1px solid var(--linia); border-top: var(--franja) solid var(--c, var(--enllac)); border-radius: var(--radi); overflow: hidden; }
+  .comp-taula tbody th { display: flex; align-items: center; gap: .75rem; width: auto; padding: .8rem 1rem; text-align: left; }
+  .comp-taula tbody th img, .comp-taula .comp-inicial { margin: 0; width: 48px; height: 48px; flex: none; }
+  .comp-taula tbody th a { font-size: 1.1rem; }
+  .comp-tria { margin-left: auto; min-height: 44px; }
+  .comp-taula tbody td, .comp-taula tbody td:nth-child(n) { display: grid; grid-template-columns: 42% 1fr; gap: .1rem .9rem; width: auto; text-align: left; padding: .6rem 1rem; border-left: 0; font-size: .95rem; align-items: center; }
+  .comp-taula tbody td::before { content: attr(data-nom); color: var(--tinta); font-weight: 700; font-size: .9rem; grid-row: 1 / span 2; }
+  .comp-taula tbody td > * { grid-column: 2; }
+  .plats { justify-content: flex-start; }
+}
+@media screen and (max-width: 600px) {
+  .comp-costat table, .comp-costat thead, .comp-costat tbody { display: block; }
+  .comp-costat tr { display: grid; grid-template-columns: repeat(var(--n, 2), minmax(0, 1fr)); }
+  .comp-costat thead td { display: none; }
+  .comp-costat tbody th { grid-column: 1 / -1; padding: .45rem .7rem; }
+  .comp-costat td { padding: .6rem .4rem; font-size: .92rem; align-content: center; }
+  .comp-costat .plats { justify-content: center; }
+}
+
+/* PDF: només la taula, en A4 apaïsat (el botó hi afegeix la classe «desa-pdf») */
+@page comparativa { size: A4 landscape; margin: 10mm; }
+@media print {
+  .desa-pdf body { background: #fff; }
+  .desa-pdf .cap, .desa-pdf .peu, .desa-pdf .salta, .desa-pdf .prova, .desa-pdf .molles, .desa-pdf .lateral, .desa-pdf .cos > *:not(.comparativa) { display: none; }
+  .desa-pdf .pagina { max-width: none; padding: 0; page: comparativa; }
+  .comparativa { margin: 0; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .comp-idioma, .comp-eines, .comp-tria, .comp-peu details, .comp-dif { display: none !important; }
+  .comparativa.activa .comp-sub { display: block; }
+  .comp-sub { padding: .4rem .8rem; }
+  .comp-cap { padding: .4rem 1rem; }
+  .comp-cap h2 { font-size: 1.15rem; }
+  .desa-pdf .comp-logo { display: block; width: 72px; height: auto; filter: invert(1); }
+  .comparativa table { font-size: 8.5pt; }
+  .comp-taula thead th { position: static; font-size: 8pt; }
+  .comp-taula td.cel-text, .val-nota, .plat { font-size: 7.5pt; }
+  .comparativa th, .comparativa td { padding: .22rem .35rem; }
+  .comparativa th a { font-size: 9pt; }
+  .comp-peu { padding: .4rem 0 0; font-size: 8pt; }
+  .comparativa th img, .comp-inicial { width: 30px; height: 30px; margin-bottom: .15rem; border-radius: 7px; }
+  .comp-taula tbody th { width: 6.5rem; }
+  .comparativa tr { break-inside: avoid; }
+  .comparativa thead { display: table-header-group; }
+}

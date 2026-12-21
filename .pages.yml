@@ -115,6 +115,14 @@ content:
                     description: Si s'omple, sota el text apareix un botó de descàrrega.
                     type: string
 
+          - name: comparativa
+            label: Taula comparativa d'apps
+            description: Mostra la taula d'apps. Les dades s'editen a «Taula comparativa d'apps» del menú del panell.
+            fields:
+              - name: nota
+                label: Nota interna (no es mostra)
+                type: string
+
           - name: videos
             label: Vídeos de YouTube
             fields:
@@ -541,6 +549,14 @@ content:
                     description: Si s'omple, sota el text apareix un botó de descàrrega.
                     type: string
 
+          - name: comparativa
+            label: Taula comparativa d'apps
+            description: Mostra la taula d'apps. Les dades s'editen a «Taula comparativa d'apps» del menú del panell.
+            fields:
+              - name: nota
+                label: Nota interna (no es mostra)
+                type: string
+
           - name: videos
             label: Vídeos de YouTube
             fields:
@@ -789,6 +805,14 @@ content:
                     label: Fitxer per descarregar (opcional)
                     description: Si s'omple, sota el text apareix un botó de descàrrega.
                     type: string
+
+          - name: comparativa
+            label: Taula comparativa d'apps
+            description: Mostra la taula d'apps. Les dades s'editen a «Taula comparativa d'apps» del menú del panell.
+            fields:
+              - name: nota
+                label: Nota interna (no es mostra)
+                type: string
 
           - name: videos
             label: Vídeos de YouTube
@@ -1082,6 +1106,71 @@ content:
             type: string
 
   # ---------------------------------------------------------------
+  - name: apps
+    label: Taula comparativa d'apps
+    description: Dades de la taula de la pàgina «Apps per a la comunicació», en els tres idiomes del web.
+    type: file
+    path: data/apps.yaml
+    format: yaml
+    fields:
+      - { name: revisat, label: Data de la darrera revisió (AAAA-MM-DD), type: string }
+      - name: columnes
+        label: Columnes
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{ca}" }
+        fields: [{ name: id, label: Codi intern (sense espais ni accents), type: string, required: true }, { name: ca, label: Català, type: string }, { name: es, label: Castellà, type: string }, { name: en, label: Anglès, type: string }]
+      - name: apps
+        label: Apps
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{nom}" }
+        fields:
+          - { name: nom, label: Nom, type: string, required: true }
+          - { name: url, label: Enllaç, type: string }
+          - { name: icona, label: Icona, type: image, options: { media: imatges } }
+          - { name: en_catala, label: Surt a la taula en català, type: boolean }
+          - { name: en_castella, label: Surt a la taula en castellà, type: boolean }
+          - name: plataformes
+            label: Dispositius
+            type: select
+            options:
+              multiple: true
+              values:
+                - { value: iphone, label: iPhone }
+                - { value: ipad, label: iPad }
+                - { value: android, label: Android }
+                - { value: windows, label: Windows }
+                - { value: mac, label: Mac }
+                - { value: linux, label: Linux }
+          - { name: nota_plataformes, label: Aclariment sobre els dispositius (opcional), type: object, fields: [{ name: ca, label: Català, type: string }, { name: es, label: Castellà, type: string }, { name: en, label: Anglès, type: string }] }
+          - { name: gratuita, label: És gratuïta, type: boolean }
+          - { name: preu, label: Preu, type: object, fields: [{ name: ca, label: Català, type: string }, { name: es, label: Castellà, type: string }, { name: en, label: Anglès, type: string }] }
+          - name: valors
+            label: Prestacions
+            type: object
+            list:
+              collapsible: { collapsed: true, summary: "{columna}: {valor}" }
+            fields:
+              - { name: columna, label: Codi de la columna, type: string, required: true }
+              - name: idioma
+                label: Val per a la taula en
+                type: select
+                options: { values: [{ value: tots, label: Català i castellà }, { value: ca, label: Només català }, { value: es, label: Només castellà }] }
+              - name: valor
+                label: Valor
+                type: select
+                options: { values: [{ value: si, label: Sí }, { value: parcial, label: En part }, { value: 'no', label: 'No' }, { value: pendent, label: Per confirmar }, { value: text, label: Només text }] }
+              - { name: ca, label: Aclariment en català, type: string }
+              - { name: es, label: Aclariment en castellà, type: string }
+              - { name: en, label: Aclariment en anglès, type: string }
+          - name: fonts
+            label: Fonts consultades
+            type: object
+            list: true
+            fields: [{ name: nom, label: Nom, type: string }, { name: url, label: Enllaç, type: string }]
+
+  # ---------------------------------------------------------------
   - name: textos
     label: Textos de la interfície (tres idiomes)
     description: Textos fixos del web (capçalera, peu, botons) en català, castellà i anglès.
@@ -1280,6 +1369,174 @@ content:
           - { name: en, label: Anglès, type: string }
       - name: no_trobada_text
         label: "Text de la pàgina no trobada"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_titol
+        label: "Comparador d'apps: Comparador d'apps de comunicació basades en pictogrames"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_disponibles
+        label: "Comparador d'apps: Apps disponibles en"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_ca
+        label: "Comparador d'apps: Català"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_es
+        label: "Comparador d'apps: Castellà"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_filtra
+        label: "Comparador d'apps: Dispositiu"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_tots
+        label: "Comparador d'apps: Tots"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_gratis
+        label: "Comparador d'apps: Només gratuïtes"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_pdf
+        label: "Comparador d'apps: Desa en PDF"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_compara
+        label: "Comparador d'apps: Compara"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_compara_ajuda
+        label: "Comparador d'apps: Marqueu dues o tres apps per veure-les de costat."
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_compara_boto
+        label: "Comparador d'apps: Compara les triades"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_torna
+        label: "Comparador d'apps: Torna a la taula completa"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_dif
+        label: "Comparador d'apps: Les files amb la marca groga són les que canvien d'una app a l'altra."
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_app
+        label: "Comparador d'apps: App"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_dispositius
+        label: "Comparador d'apps: Dispositius"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_preu
+        label: "Comparador d'apps: Preu"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_si
+        label: "Comparador d'apps: Sí"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_no
+        label: "Comparador d'apps: No"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_parcial
+        label: "Comparador d'apps: En part"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_pendent
+        label: "Comparador d'apps: Per confirmar"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_buit
+        label: "Comparador d'apps: Cap app compleix aquests filtres."
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_revisat
+        label: "Comparador d'apps: Darrera revisió"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_fonts
+        label: "Comparador d'apps: Fonts consultades"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: comp_apps
+        label: "Comparador d'apps: apps"
         type: object
         fields:
           - { name: ca, label: Català, type: string }
