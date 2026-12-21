@@ -110,3 +110,103 @@ no_trobada_text:
   ca: Potser l'adreça ha canviat. Podeu tornar a l'inici o fer servir el menú per trobar la secció que cerqueu.
   es: Quizá la dirección ha cambiado. Podéis volver al inicio o usar el menú para encontrar la sección que buscáis.
   en: The address may have changed. You can go back to the home page or use the menu to find the section you are looking for.
+comp_titol:
+  ca: Comparador d'apps de comunicació basades en pictogrames
+  es: Comparador de apps de comunicación basadas en pictogramas
+  en: Comparison of symbol-based communication apps
+comp_disponibles:
+  ca: Apps disponibles en
+  es: Apps disponibles en
+  en: Apps available in
+comp_ca:
+  ca: Català
+  es: Catalán
+  en: Catalan
+comp_es:
+  ca: Castellà
+  es: Castellano
+  en: Spanish
+comp_filtra:
+  ca: Dispositiu
+  es: Dispositivo
+  en: Device
+comp_tots:
+  ca: Tots
+  es: Todos
+  en: All
+comp_gratis:
+  ca: Només gratuïtes
+  es: Solo gratuitas
+  en: Free only
+comp_pdf:
+  ca: Desa en PDF
+  es: Guardar en PDF
+  en: Save as PDF
+comp_compara:
+  ca: Compara
+  es: Comparar
+  en: Compare
+comp_compara_ajuda:
+  ca: Marqueu 2 o 3 apps per comparar-les.
+  es: Marcad 2 o 3 apps para compararlas.
+  en: Tick 2 or 3 apps to compare them.
+comp_compara_boto:
+  ca: Compara les triades
+  es: Comparar las elegidas
+  en: Compare selected
+comp_torna:
+  ca: Torna a la taula completa
+  es: Volver a la tabla completa
+  en: Back to the full table
+comp_dif:
+  ca: Les files amb la marca groga són les que canvien d'una app a l'altra.
+  es: Las filas con la marca amarilla son las que cambian de una app a otra.
+  en: Rows with the yellow mark differ between the apps.
+comp_app:
+  ca: App
+  es: App
+  en: App
+comp_dispositius:
+  ca: Dispositius
+  es: Dispositivos
+  en: Devices
+comp_preu:
+  ca: Preu
+  es: Precio
+  en: Price
+comp_si:
+  ca: Sí
+  es: Sí
+  en: 'Yes'
+comp_no:
+  ca: 'No'
+  es: 'No'
+  en: 'No'
+comp_parcial:
+  ca: En part
+  es: En parte
+  en: Partly
+comp_pendent:
+  ca: Per confirmar
+  es: Por confirmar
+  en: To be confirmed
+comp_buit:
+  ca: Cap app compleix aquests filtres.
+  es: Ninguna app cumple estos filtros.
+  en: No app matches these filters.
+comp_revisat:
+  ca: Darrera revisió
+  es: Última revisión
+  en: Last reviewed
+comp_fonts:
+  ca: Fonts consultades
+  es: Fuentes consultadas
+  en: Sources
+comp_apps:
+  ca: apps
+  es: apps
+  en: apps
+comp_versio:
+  ca: Darrera versió
+  es: Última versión
+  en: Latest version

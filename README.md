@@ -5,6 +5,7 @@ Codi i contingut del web de la Unitat de Tècniques Augmentatives de Comunicaci�
 - `content/` — una pàgina per fitxer (text i blocs: fitxes, vídeos, descàrregues...), en català.
 - `content-es/`, `content-en/` — les mateixes pàgines en castellà i anglès, amb el mateix camí i nom de fitxer.
 - `data/` — menú (`menu.yaml`, amb els noms en els tres idiomes), dades generals (`site.yaml`), textos fixos de la interfície en tres idiomes (`textos.yaml`), icones.
+- `data/apps.yaml` — taula comparativa d'apps (columnes, apps, valors en els tres idiomes, fonts i data de revisió); es mostra amb el bloc `comparativa`.
 - `assets/` — imatges, full d'estil i JavaScript.
 - `templates/` — plantilles HTML.
 - `build.py` — genera el web a `dist/`.

@@ -25,6 +25,7 @@ SITE = yaml.safe_load(open(os.path.join(ROOT, 'data/site.yaml')))
 MENU = yaml.safe_load(open(os.path.join(ROOT, 'data/menu.yaml')))['menu']
 ICONS = yaml.safe_load(open(os.path.join(ROOT, 'data/icones.yaml')))
 TEXTOS = yaml.safe_load(open(os.path.join(ROOT, 'data/textos.yaml')))
+APPS = yaml.safe_load(open(os.path.join(ROOT, 'data/apps.yaml')))
 
 # Idiomes del web: el primer és el principal (sense prefix a l'adreça)
 IDIOMES = [
@@ -165,8 +166,28 @@ def file_kind(name):
     return ext.upper() if ext else ''
 
 
+PLATAFORMES = {'iphone': 'iPhone', 'ipad': 'iPad', 'android': 'Android', 'windows': 'Windows', 'mac': 'Mac', 'linux': 'Linux'}
+
+
+def valor_app(app, columna, taula):
+    """Valor d'una app en una columna: el propi de l'idioma de la taula (ca/es) passa davant del general."""
+    propis = [v for v in app.get('valors') or [] if v.get('columna') == columna]
+    for idioma in (taula, 'tots'):
+        for v in propis:
+            if (v.get('idioma') or 'tots') == idioma:
+                # el panell pot desar «no» sense cometes, que en YAML és False
+                valor = v.get('valor')
+                return dict(v, valor={False: 'no', True: 'si', None: 'pendent'}.get(valor, valor))
+    return {'valor': 'pendent'}
+
+
+def data_llegible(d):
+    return '/'.join(reversed(str(d or '').split('-')))
+
+
 env = Environment(loader=FileSystemLoader(os.path.join(ROOT, 'templates')), autoescape=select_autoescape(['html']))
-env.globals.update(SITE=SITE, MENU=MENU, ICONS=ICONS, PREVIEW=PREVIEW, file_kind=file_kind, IDIOMES=IDIOMES)
+env.globals.update(SITE=SITE, MENU=MENU, ICONS=ICONS, PREVIEW=PREVIEW, file_kind=file_kind, IDIOMES=IDIOMES,
+                   APPS=APPS, PLATAFORMES=PLATAFORMES, valor_app=valor_app, data_llegible=data_llegible)
 
 
 def make_titol(lang):

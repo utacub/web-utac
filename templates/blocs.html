@@ -30,6 +30,75 @@
 {% endif %}
 {%- endmacro -%}
 
+{%- macro marca_valor(v) -%}
+{% if v.valor in ('si', 'no', 'parcial', 'pendent') %}<span class="val val-{{ v.valor }}">{{ icon('val_' ~ v.valor) }}{{ T['comp_' ~ v.valor] }}</span>{% endif %}
+{%- if v[lang] %}<span class="val-nota">{{ v[lang] }}</span>{% endif %}
+{%- endmacro -%}
+
+{%- macro comparativa() -%}
+<section class="comparativa" id="comparativa" aria-labelledby="comp-titol" data-taula="{{ 'es' if lang == 'es' else 'ca' }}">
+  <div class="comp-cap">
+    <img class="comp-logo" src="{{ img(SITE.logo) }}" alt="" width="96" height="45">
+    <h2 id="comp-titol">{{ T.comp_titol }}</h2>
+    <div class="comp-idioma" role="group" aria-label="{{ T.comp_disponibles }}" hidden>
+      <span aria-hidden="true">{{ T.comp_disponibles }}</span>
+      <div class="comp-segments">
+        {% for t in ('ca', 'es') %}<button type="button" data-tria-taula="{{ t }}" aria-pressed="false">{{ T['comp_' ~ t] }}</button>{% endfor %}
+      </div>
+    </div>
+  </div>
+  <div class="comp-eines" hidden>
+    <label class="comp-camp">{{ T.comp_filtra }}
+      <select class="comp-plataforma"><option value="">{{ T.comp_tots }}</option>{% for k, n in PLATAFORMES.items() %}<option value="{{ k }}">{{ n }}</option>{% endfor %}</select>
+    </label>
+    <label class="comp-check"><input type="checkbox" class="comp-gratis"> {{ T.comp_gratis }}</label>
+    <p class="comp-ajuda">{{ T.comp_compara_ajuda }}</p>
+    <button type="button" class="comp-boto comp-obre" disabled>{{ T.comp_compara_boto }} <span class="comp-compte"></span></button>
+    <button type="button" class="comp-boto comp-torna" hidden>{{ T.comp_torna }}</button>
+    <button type="button" class="comp-boto comp-pdf">{{ icon('descarrega') }}{{ T.comp_pdf }}</button>
+  </div>
+  <p class="vh comp-estat" role="status"></p>
+  {% for t in ('ca', 'es') %}
+  <div class="comp-taula" data-taula="{{ t }}">
+    <p class="comp-sub">{{ T.comp_disponibles }} <strong>{{ T['comp_' ~ t]|lower if lang != 'en' else T['comp_' ~ t] }}</strong></p>
+    <table>
+      <caption class="vh">{{ T.comp_titol }}. {{ T.comp_disponibles }}: {{ T['comp_' ~ t] }}</caption>
+      <thead><tr>
+        <th scope="col">{{ T.comp_app }}</th><th scope="col">{{ T.comp_dispositius }}</th><th scope="col">{{ T.comp_preu }}</th><th scope="col">{{ T.comp_versio }}</th>
+        {% for c in APPS.columnes %}<th scope="col">{{ c[lang] or c.ca }}</th>{% endfor %}
+      </tr></thead>
+      <tbody>
+        {% for a in APPS.apps if (a.en_catala if t == 'ca' else a.en_castella) %}
+        <tr data-app="{{ a.nom }}" data-plataformes="{{ (a.plataformes or [])|join(' ') }}" data-gratuita="{{ 1 if a.gratuita else 0 }}">
+          <th scope="row">
+            {% if a.icona %}<img src="{{ img(a.icona) }}" alt="" width="56" height="56">{% else %}<span class="comp-inicial" aria-hidden="true">{{ a.nom[0] }}</span>{% endif %}
+            <a href="{{ link(a.url) }}">{{ a.nom }}</a>
+            <label class="comp-tria" hidden><input type="checkbox"> {{ T.comp_compara }}<span class="vh"> {{ a.nom }}</span></label>
+          </th>
+          <td data-nom="{{ T.comp_dispositius }}"><span class="plats">{% for p in a.plataformes or [] %}<span class="plat">{{ PLATAFORMES[p] }}</span> {% endfor %}</span>{% if a.nota_plataformes and a.nota_plataformes[lang] %}<span class="val-nota">{{ a.nota_plataformes[lang] }}</span>{% endif %}</td>
+          <td data-nom="{{ T.comp_preu }}">{{ (a.preu or {})[lang] }}</td>
+          {% set dv = a.darrera_versio or {} %}<td{% if not dv.data %} class="cel-pendent"{% endif %} data-nom="{{ T.comp_versio }}">{% if dv.data %}<time datetime="{{ dv.data }}">{% if dv.font %}<a href="{{ link(dv.font) }}">{{ data_llegible(dv.data) }}</a>{% else %}{{ data_llegible(dv.data) }}{% endif %}</time>{% else %}{{ marca_valor({'valor': 'pendent'}) }}{% endif %}</td>
+          {% for c in APPS.columnes %}{% set v = valor_app(a, c.id, t) %}<td class="cel-{{ v.valor }}" data-nom="{{ c[lang] or c.ca }}">{{ marca_valor(v) }}</td>{% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <p class="comp-buit" hidden>{{ T.comp_buit }}</p>
+  </div>
+  {% endfor %}
+  <div class="comp-costat" hidden>
+    <p class="comp-dif">{{ T.comp_dif }}</p>
+    <table><caption class="vh">{{ T.comp_compara_boto }}</caption><thead></thead><tbody></tbody></table>
+  </div>
+  <div class="comp-peu">
+    <p>{{ T.comp_revisat }}: {{ data_llegible(APPS.revisat) }} · www.utac.cat</p>
+    <details><summary>{{ T.comp_fonts }}</summary>
+      <ul>{% for a in APPS.apps if a.fonts %}<li><strong>{{ a.nom }}:</strong> {% for f in a.fonts %}<a href="{{ link(f.url) }}">{{ f.nom }}</a>{{ ', ' if not loop.last }}{% endfor %}</li>{% endfor %}</ul>
+    </details>
+  </div>
+</section>
+{%- endmacro -%}
+
 {%- macro bloc(b) -%}
 {% if b.tipus == 'text' %}
 <div class="text">{{ md(b.text)|safe }}</div>
@@ -101,6 +170,9 @@
   </li>
   {% endfor %}
 </ul>
+
+{% elif b.tipus == 'comparativa' %}
+{{ comparativa() }}
 
 {% elif b.tipus == 'mapa' %}
 <div class="mapa-bloc">

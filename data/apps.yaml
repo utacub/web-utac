@@ -1,0 +1,169 @@
+# Taula comparativa d'apps de CAA (pàgina «Apps per a la comunicació»).
+# Cada valor és d'una columna i val per a tots els idiomes o només per a la taula en català (ca) o en castellà (es).
+# valor: si · parcial · no · pendent (encara no confirmat) · text (només descripció)
+revisat: '2026-12-21'
+columnes:
+- { id: mil, ca: Vocabularis de més de 1.000 símbols, es: Vocabularios de más de 1.000 símbolos, en: 'Vocabularies of over 1,000 symbols' }
+- { id: organitzacio, ca: Organització dels símbols a cada pàgina, es: Organización de los símbolos en cada página, en: Symbol layout on each page }
+- { id: conjugacio, ca: Conjugació o concordança, es: Conjugación o concordancia, en: Conjugation or agreement }
+- { id: ocultar, ca: Permet ocultar cel·les, es: Permite ocultar celdas, en: Cells can be hidden }
+- { id: teclat, ca: Teclat dins de l'app, es: Teclado dentro de la app, en: In-app keyboard }
+- { id: prediccio, ca: Predicció de paraules, es: Predicción de palabras, en: Word prediction }
+- { id: edicio, ca: On es pot editar el vocabulari, es: Dónde se puede editar el vocabulario, en: Where vocabulary can be edited }
+apps:
+- nom: Asterics AAC
+  url: https://grid.asterics.eu/
+  icona: apps-per-a-la-comunicacio--android-01.webp
+  en_catala: true
+  en_castella: true
+  plataformes: [iphone, ipad, android, windows, mac, linux]
+  gratuita: true
+  preu: { ca: Gratuïta, es: Gratuita, en: Free }
+  darrera_versio: { data: '2026-12-15', font: 'https://github.com/asterics/AsTeRICS-Grid/releases' }
+  valors:
+  - { columna: mil, idioma: tots, valor: si }
+  - columna: organitzacio
+    idioma: tots
+    valor: text
+    ca: Graella fixa, amb files i columnes a triar. Cada element manté la posició.
+    es: Cuadrícula fija, con filas y columnas a elegir. Cada elemento mantiene su posición.
+    en: Fixed grid with a choice of rows and columns. Each item keeps its position.
+  - { columna: conjugacio, idioma: ca, valor: 'no' }
+  - { columna: conjugacio, idioma: es, valor: si, ca: Amb connexió, es: Con conexión, en: Online }
+  - { columna: ocultar, idioma: tots, valor: si }
+  - { columna: teclat, idioma: tots, valor: si }
+  - { columna: prediccio, idioma: tots, valor: si, ca: Només amb el teclat, es: Solo con el teclado, en: Keyboard only }
+  - { columna: edicio, idioma: tots, valor: text, ca: 'Qualsevol dispositiu, amb usuari i contrasenya', es: 'Cualquier dispositivo, con usuario y contraseña', en: 'Any device, with username and password' }
+  fonts:
+  - { nom: Ace Centre, url: 'https://acecentre.org.uk/language-library/asterics-grid' }
+  - { nom: AsTeRICS Grid (GitHub), url: 'https://github.com/asterics/AsTeRICS-Grid' }
+  - { nom: ARASAAC, url: 'https://aulaabierta.arasaac.org/en/asterics-grid-communicator-20-gramatical-correction' }
+- nom: JoComunico
+  url: http://jocomunico.com/#/home
+  icona: apps-per-a-la-comunicacio--android-03.webp
+  en_catala: true
+  en_castella: true
+  plataformes: [iphone, ipad, android, windows, mac]
+  nota_plataformes: { ca: 'Al mòbil i a la tauleta, des del navegador i amb connexió', es: 'En el móvil y la tableta, desde el navegador y con conexión', en: 'On phones and tablets, in the browser and online' }
+  gratuita: true
+  preu: { ca: Gratuïta, es: Gratuita, en: Free }
+  darrera_versio: { data: '2023-09-22', font: 'https://jocomunico.com' }
+  valors:
+  - { columna: mil, idioma: tots, valor: si }
+  - columna: organitzacio
+    idioma: tots
+    valor: text
+    ca: Graella fixa, amb files i columnes a triar. Cada element manté la posició.
+    es: Cuadrícula fija, con filas y columnas a elegir. Cada elemento mantiene su posición.
+    en: Fixed grid with a choice of rows and columns. Each item keeps its position.
+  - { columna: conjugacio, idioma: tots, valor: si }
+  - { columna: ocultar, idioma: tots, valor: si }
+  - { columna: teclat, idioma: tots, valor: si }
+  - { columna: prediccio, idioma: tots, valor: si }
+  - { columna: edicio, idioma: tots, valor: text, ca: 'Qualsevol dispositiu, amb usuari i contrasenya', es: 'Cualquier dispositivo, con usuario y contraseña', en: 'Any device, with username and password' }
+  fonts:
+  - { nom: Joan Pahisa, url: 'http://joanpahisa.com/en/jocomunico/' }
+  - { nom: SID-INICO (Universidad de Salamanca), url: 'https://sid-inico.usal.es/?p=256185' }
+- nom: Verbo 2
+  url: https://www.eneso.es/shop/3127-verbo-2-multiplataforma-774
+  icona: apps-per-a-la-comunicacio--ios-09.webp
+  en_catala: true
+  en_castella: true
+  plataformes: [iphone, ipad, android, windows, mac, linux]
+  gratuita: false
+  preu: { ca: 399 € (llicència definitiva). Prova de 30 dies., es: 399 € (licencia definitiva). Prueba de 30 días., en: €399 (permanent licence). 30-day trial. }
+  darrera_versio: { data: '2026-12-20', font: 'https://apps.apple.com/es/app/id6755775562' }
+  valors:
+  - { columna: mil, idioma: tots, valor: si }
+  - columna: organitzacio
+    idioma: tots
+    valor: text
+    ca: Taulers dividits en pàgines, que poden servir de plantilla per a altres pàgines.
+    es: Tableros divididos en páginas, que pueden servir de plantilla para otras páginas.
+    en: Boards split into pages, which can act as templates for other pages.
+  - { columna: conjugacio, idioma: tots, valor: si }
+  - { columna: ocultar, idioma: tots, valor: si, ca: Per nivells, es: Por niveles, en: By level }
+  - { columna: teclat, idioma: tots, valor: si }
+  - { columna: prediccio, idioma: tots, valor: si }
+  - { columna: edicio, idioma: tots, valor: text, ca: Qualsevol dispositiu compatible, es: Cualquier dispositivo compatible, en: Any supported device }
+  fonts:
+  - { nom: Eneso (botiga), url: 'https://www.eneso.es/shop/3127-verbo-2-multiplataforma-774' }
+  - { nom: Eneso (blog), url: 'https://www.eneso.es/blog/eneso-blog-4/presentamos-verbo-2-162' }
+  - { nom: App Store, url: 'https://apps.apple.com/app/id6755775562' }
+- nom: Grid for iPad
+  url: https://apps.apple.com/app/id1064332378
+  icona: apps-per-a-la-comunicacio--ios-03.webp
+  en_catala: true
+  en_castella: true
+  plataformes: [ipad]
+  gratuita: false
+  preu: { ca: 'Subscripció mensual d''11,99 € o pagament únic de 299,99 €', es: 'Suscripción mensual de 11,99 € o pago único de 299,99 €', en: 'Monthly subscription of €11.99 or one-off payment of €299.99' }
+  darrera_versio: { data: '2026-12-10', font: 'https://apps.apple.com/app/id1064332378' }
+  valors:
+  - { columna: mil, idioma: tots, valor: si }
+  - columna: organitzacio
+    idioma: tots
+    valor: text
+    ca: Graelles predefinides de diverses mides, des de 8 fins a més de 100 cel·les.
+    es: Cuadrículas predefinidas de varios tamaños, desde 8 hasta más de 100 celdas.
+    en: Ready-made grids in several sizes, from 8 to over 100 cells.
+  - { columna: conjugacio, idioma: tots, valor: si }
+  - { columna: ocultar, idioma: tots, valor: si }
+  - { columna: teclat, idioma: tots, valor: si }
+  - { columna: prediccio, idioma: tots, valor: si }
+  - { columna: edicio, idioma: tots, valor: text, ca: 'L''iPad, o a distància des de Windows', es: 'El iPad, o a distancia desde Windows', en: 'The iPad, or remotely from Windows' }
+  fonts:
+  - { nom: Smartbox (idiomes), url: 'https://hub.smartboxaac.com/knowledgebase/which-languages-does-grid-for-ipad-support' }
+  - { nom: App Store, url: 'https://apps.apple.com/es/app/grid-for-ipad-aac/id1064332378' }
+  - { nom: AbleNet, url: 'https://support.ablenetinc.com/speech-app/grid-for-ipad/' }
+- nom: TD Snap
+  url: https://www.tobiidynavox.com/products/td-snap
+  icona: apps-per-a-la-comunicacio--ios-02.webp
+  en_catala: true
+  en_castella: true
+  plataformes: [ipad, windows]
+  gratuita: false
+  preu: { ca: 'Gratuïta sense veu. Amb veu: iPad, 9,99 € al mes; Windows, 236,50 € (preu de distribuïdor).', es: 'Gratuita sin voz. Con voz: iPad, 9,99 € al mes; Windows, 236,50 € (precio de distribuidor).', en: 'Free without speech. With speech: iPad, €9.99 a month; Windows, €236.50 (reseller price).' }
+  darrera_versio: { data: '2026-12-21', font: 'https://apps.apple.com/es/app/td-snap/id1072799231' }
+  valors:
+  - { columna: mil, idioma: tots, valor: si }
+  - columna: organitzacio
+    idioma: tots
+    valor: text
+    ca: Graella d'1 × 1 a 8 × 10 cel·les en el vocabulari Core First.
+    es: Cuadrícula de 1 × 1 a 8 × 10 celdas en el vocabulario Core First.
+    en: Grid from 1 × 1 to 8 × 10 cells in the Core First vocabulary.
+  - { columna: conjugacio, idioma: ca, valor: 'no' }
+  - { columna: conjugacio, idioma: es, valor: si, ca: Amb botons de formes de paraula, es: Con botones de formas de palabra, en: With word-form buttons }
+  - { columna: ocultar, idioma: tots, valor: si }
+  - { columna: teclat, idioma: tots, valor: si }
+  - { columna: prediccio, idioma: tots, valor: si }
+  - { columna: edicio, idioma: tots, valor: text, ca: 'iPad o Windows, amb sincronització', es: 'iPad o Windows, con sincronización', en: 'iPad or Windows, with syncing' }
+  fonts:
+  - { nom: Manual de TD Snap 1.42, url: 'https://download.mytobiidynavox.com/Snap/documents/TD_Snap_UsersManual_en-US.pdf' }
+  - { nom: App Store, url: 'https://apps.apple.com/es/app/td-snap/id1072799231' }
+  - { nom: Qinera (preu per a Windows), url: 'https://qinera.com/es/tienda/software-para-la-comunicacion/td-snap-windows' }
+- nom: Proloquo2Go
+  url: https://apps.apple.com/es/app/proloquo2go/id308368164
+  icona: apps-per-a-la-comunicacio--proloquo2go.webp
+  en_catala: false
+  en_castella: true
+  plataformes: [iphone, ipad]
+  gratuita: false
+  preu: { ca: '299,99 € (pagament únic)', es: '299,99 € (pago único)', en: '€299.99 (one-off payment)' }
+  darrera_versio: { data: '2026-10-05', font: 'https://apps.apple.com/es/app/proloquo2go/id308368164' }
+  valors:
+  - { columna: mil, idioma: tots, valor: si }
+  - columna: organitzacio
+    idioma: tots
+    valor: text
+    ca: Graella fixa, amb files i columnes a triar. Cada element manté la posició.
+    es: Cuadrícula fija, con filas y columnas a elegir. Cada elemento mantiene su posición.
+    en: Fixed grid with a choice of rows and columns. Each item keeps its position.
+  - { columna: conjugacio, idioma: tots, valor: si, ca: 'No automàtica, amb pulsació llarga', es: 'No automática, con pulsación larga', en: 'Not automatic, with a long press' }
+  - { columna: ocultar, idioma: tots, valor: si }
+  - { columna: teclat, idioma: tots, valor: si }
+  - { columna: prediccio, idioma: tots, valor: si, ca: Només amb el teclat del sistema, es: Solo con el teclado del sistema, en: System keyboard only }
+  - { columna: edicio, idioma: tots, valor: text, ca: El mateix dispositiu, es: El propio dispositivo, en: The device itself }
+  fonts:
+  - { nom: App Store, url: 'https://apps.apple.com/es/app/proloquo2go/id308368164' }
