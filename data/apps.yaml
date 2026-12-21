@@ -19,7 +19,7 @@ apps:
   plataformes: [iphone, ipad, android, windows, mac, linux]
   gratuita: true
   preu: { ca: Gratuïta, es: Gratuita, en: Free }
-  darrera_versio: { data: '2026-10-21', font: 'https://github.com/asterics/AsTeRICS-Grid/releases' }
+  darrera_versio: { data: '2026-12-15', font: 'https://github.com/asterics/AsTeRICS-Grid/releases' }
   valors:
   - { columna: mil, idioma: tots, valor: si }
   - columna: organitzacio
@@ -44,10 +44,10 @@ apps:
   en_catala: true
   en_castella: true
   plataformes: [iphone, ipad, android, windows, mac]
-  nota_plataformes: { ca: 'Requereix connexió, excepte la versió d''ordinador', es: 'Requiere conexión, excepto la versión de ordenador', en: 'Needs a connection, except the computer version' }
+  nota_plataformes: { ca: 'Al mòbil i a la tauleta, des del navegador i amb connexió', es: 'En el móvil y la tableta, desde el navegador y con conexión', en: 'On phones and tablets, in the browser and online' }
   gratuita: true
   preu: { ca: Gratuïta, es: Gratuita, en: Free }
-  darrera_versio: { data: '' }
+  darrera_versio: { data: '2023-09-22', font: 'https://jocomunico.com' }
   valors:
   - { columna: mil, idioma: tots, valor: si }
   - columna: organitzacio
@@ -72,7 +72,7 @@ apps:
   plataformes: [iphone, ipad, android, windows, mac, linux]
   gratuita: false
   preu: { ca: 399 € (llicència definitiva). Prova de 30 dies., es: 399 € (licencia definitiva). Prueba de 30 días., en: €399 (permanent licence). 30-day trial. }
-  darrera_versio: { data: '2026-12-17', font: 'https://play.google.com/store/apps/details?id=es.eneso.verbo2' }
+  darrera_versio: { data: '2026-12-20', font: 'https://apps.apple.com/es/app/id6755775562' }
   valors:
   - { columna: mil, idioma: tots, valor: si }
   - columna: organitzacio
@@ -98,7 +98,7 @@ apps:
   plataformes: [ipad]
   gratuita: false
   preu: { ca: 'Subscripció mensual d''11,99 € o pagament únic de 299,99 €', es: 'Suscripción mensual de 11,99 € o pago único de 299,99 €', en: 'Monthly subscription of €11.99 or one-off payment of €299.99' }
-  darrera_versio: { data: '2026-11-16', font: 'https://apps.apple.com/app/id1064332378' }
+  darrera_versio: { data: '2026-12-10', font: 'https://apps.apple.com/app/id1064332378' }
   valors:
   - { columna: mil, idioma: tots, valor: si }
   - columna: organitzacio
@@ -123,7 +123,7 @@ apps:
   en_castella: true
   plataformes: [ipad, windows]
   gratuita: false
-  preu: { ca: 'Gratuïta sense veu. Amb veu a l''iPad, 9,99 € al mes.', es: 'Gratuita sin voz. Con voz en el iPad, 9,99 € al mes.', en: 'Free without speech. With speech on iPad, €9.99 a month.' }
+  preu: { ca: 'Gratuïta sense veu. Amb veu: iPad, 9,99 € al mes; Windows, 236,50 € (preu de distribuïdor).', es: 'Gratuita sin voz. Con voz: iPad, 9,99 € al mes; Windows, 236,50 € (precio de distribuidor).', en: 'Free without speech. With speech: iPad, €9.99 a month; Windows, €236.50 (reseller price).' }
   darrera_versio: { data: '2026-12-21', font: 'https://apps.apple.com/es/app/td-snap/id1072799231' }
   valors:
   - { columna: mil, idioma: tots, valor: si }
@@ -142,9 +142,10 @@ apps:
   fonts:
   - { nom: Manual de TD Snap 1.42, url: 'https://download.mytobiidynavox.com/Snap/documents/TD_Snap_UsersManual_en-US.pdf' }
   - { nom: App Store, url: 'https://apps.apple.com/es/app/td-snap/id1072799231' }
+  - { nom: Qinera (preu per a Windows), url: 'https://qinera.com/es/tienda/software-para-la-comunicacion/td-snap-windows' }
 - nom: Proloquo2Go
   url: https://apps.apple.com/es/app/proloquo2go/id308368164
-  icona: ''
+  icona: apps-per-a-la-comunicacio--proloquo2go.webp
   en_catala: false
   en_castella: true
   plataformes: [iphone, ipad]
