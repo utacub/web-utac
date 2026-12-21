@@ -477,7 +477,7 @@ details[open] > summary::after { content: "–"; }
 }
 
 /* PDF: només la taula, en A4 apaïsat (el botó hi afegeix la classe «desa-pdf») */
-@page comparativa { size: A4 landscape; margin: 10mm; }
+@page comparativa { size: A4 landscape; margin: 8mm 10mm; }
 @media print {
   .desa-pdf body { background: #fff; }
   .desa-pdf .cap, .desa-pdf .peu, .desa-pdf .salta, .desa-pdf .prova, .desa-pdf .molles, .desa-pdf .lateral, .desa-pdf .cos > *:not(.comparativa) { display: none; }
@@ -486,10 +486,10 @@ details[open] > summary::after { content: "–"; }
   .comp-idioma, .comp-eines, .comp-tria, .comp-peu details, .comp-dif { display: none !important; }
   .comparativa.activa .comp-sub { display: block; }
   .comp-sub { padding: .4rem .8rem; }
-  .comp-cap { padding: .4rem 1rem; }
+  .comp-cap { padding: .25rem 1rem; }
   .comp-cap h2 { font-size: 1.15rem; }
-  .desa-pdf .comp-logo { display: block; width: 72px; height: auto; filter: invert(1); }
-  .comparativa table { font-size: 8.5pt; }
+  .desa-pdf .comp-logo { display: block; width: 60px; height: auto; filter: invert(1); }
+  .comparativa table { font-size: 8pt; line-height: 1.25; }
   .comp-taula thead th { position: static; font-size: 8pt; }
   .comp-taula td.cel-text, .val-nota, .plat { font-size: 7.5pt; }
   .comparativa th, .comparativa td { padding: .22rem .35rem; }
@@ -497,6 +497,8 @@ details[open] > summary::after { content: "–"; }
   .comp-peu { padding: .4rem 0 0; font-size: 8pt; }
   .comparativa th img, .comp-inicial { width: 30px; height: 30px; margin-bottom: .15rem; border-radius: 7px; }
   .comp-taula tbody th { width: 6.5rem; }
+  .comp-taula td:nth-child(2) { width: 10.5rem; }
+  .comp-sub { padding: .25rem .8rem; }
   .comparativa tr { break-inside: avoid; }
   .comparativa thead { display: table-header-group; }
 }
