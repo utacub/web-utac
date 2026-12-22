@@ -1,0 +1,17 @@
+UTAC · LOGOTIPS
+22 de desembre de 2026
+
+Dues versions amb la mateixa mida (2400 x 1429 px), el mateix marge (60 px) i el fons transparent.
+Són intercanviables: el dibuix ocupa el mateix espai a totes dues.
+
+Fons blanc o clar: UTAC-negre-transparent.png
+Fons fosc: UTAC-blanc-transparent.png
+La versió blanca sembla buida quan el visor té el fons blanc.
+Mantén sempre la proporció.
+
+ORIGEN
+Retallades i redimensionades a partir dels dos arxius originals d'en Marc.
+
+REUTILITZACIÓ ENTRE PROJECTES
+https://www.utac.cat/assets/marca/utac/UTAC-negre-transparent.png
+https://www.utac.cat/assets/marca/utac/UTAC-blanc-transparent.png
