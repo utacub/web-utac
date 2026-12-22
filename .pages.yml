@@ -160,6 +160,13 @@ content:
                     label: Enllaç de descàrrega
                     description: Enllaç de Dropbox o Google Drive. Si és una carpeta amb diversos fitxers, deixeu-ho buit i ompliu «Fitxers de la carpeta».
                     type: string
+                  - name: editable
+                    label: Enllaç a la versió editable (opcional)
+                    description: Si s'omple, la targeta mostra dos botons, «PDF» i «Editable». Cal posar-hi també la miniatura.
+                    type: string
+                  - name: nota
+                    label: Forma d'ús o nota breu (opcional, només amb versió editable)
+                    type: string
                   - name: miniatura
                     label: Miniatura de la primera pàgina (opcional)
                     description: Si tots els fitxers del bloc en tenen, es mostren com a targetes amb imatge.
@@ -594,6 +601,13 @@ content:
                     label: Enllaç de descàrrega
                     description: Enllaç de Dropbox o Google Drive. Si és una carpeta amb diversos fitxers, deixeu-ho buit i ompliu «Fitxers de la carpeta».
                     type: string
+                  - name: editable
+                    label: Enllaç a la versió editable (opcional)
+                    description: Si s'omple, la targeta mostra dos botons, «PDF» i «Editable». Cal posar-hi també la miniatura.
+                    type: string
+                  - name: nota
+                    label: Forma d'ús o nota breu (opcional, només amb versió editable)
+                    type: string
                   - name: miniatura
                     label: Miniatura de la primera pàgina (opcional)
                     description: Si tots els fitxers del bloc en tenen, es mostren com a targetes amb imatge.
@@ -850,6 +864,13 @@ content:
                   - name: url
                     label: Enllaç de descàrrega
                     description: Enllaç de Dropbox o Google Drive. Si és una carpeta amb diversos fitxers, deixeu-ho buit i ompliu «Fitxers de la carpeta».
+                    type: string
+                  - name: editable
+                    label: Enllaç a la versió editable (opcional)
+                    description: Si s'omple, la targeta mostra dos botons, «PDF» i «Editable». Cal posar-hi també la miniatura.
+                    type: string
+                  - name: nota
+                    label: Forma d'ús o nota breu (opcional, només amb versió editable)
                     type: string
                   - name: miniatura
                     label: Miniatura de la primera pàgina (opcional)
@@ -1286,6 +1307,20 @@ content:
           - { name: en, label: Anglès, type: string }
       - name: descarrega_html
         label: "Botó de descàrrega dels jocs"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: versio_pdf
+        label: "Botó de la versió PDF"
+        type: object
+        fields:
+          - { name: ca, label: Català, type: string }
+          - { name: es, label: Castellà, type: string }
+          - { name: en, label: Anglès, type: string }
+      - name: versio_editable
+        label: "Botó de la versió editable"
         type: object
         fields:
           - { name: ca, label: Català, type: string }

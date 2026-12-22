@@ -62,6 +62,14 @@ descarrega_html:
   ca: Descarrega l'HTML
   es: Descargar el HTML
   en: Download the HTML
+versio_pdf:
+  ca: PDF
+  es: PDF
+  en: PDF
+versio_editable:
+  ca: Editable
+  es: Editable
+  en: Editable
 fitxers:
   ca: fitxers
   es: archivos

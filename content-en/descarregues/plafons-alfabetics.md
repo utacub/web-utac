@@ -3,59 +3,135 @@ titol: Alphabet boards
 ordre: 11
 blocs:
 - tipus: text
-  text: If you have any questions about how to install or use the files on this page, you can email [utac@ub.edu](mailto:utac@ub.edu) or [utac.sirius.dretssocials@gencat.cat](mailto:utac.sirius.dretssocials@gencat.cat).
+  text: 'Boards to print, grouped by access method. Some can be used in several ways, as noted under each one. Every file starts with a short text explaining how to use the board. You can download it as a PDF, ready to print, or as a PowerPoint file, to adapt it to each person. The documents are in Catalan, except for the Spanish phrases, whose instructions are in Catalan.
+
+
+    If you have any questions about how to install or use the files on this page, you can email [utac@ub.edu](mailto:utac@ub.edu) or [utac.sirius.dretssocials@gencat.cat](mailto:utac.sirius.dretssocials@gencat.cat).'
+- tipus: text
+  text: '## Direct pointing
+
+
+    The person points to the letters with a finger, a hand or a pointer.'
 - tipus: descarregues
   fitxers:
-  - nom: ABC BLOCS GROC WORD AMB NUMEROS.doc
-    url: https://drive.google.com/file/d/0B09QklhSdnJldGNCUEFPT0txU1U/view?usp=sharing&resourcekey=0-n2iMZFGwfU8s9DSXt7hr6w
-    miniatura: miniatures/abc-blocs-groc-word-amb-numeros.webp
-  - nom: ABCBLOCSGROCWORD CODI COLOR.pdf
-    url: https://drive.google.com/file/d/0B09QklhSdnJlclhTQzBJbC16QmM/view?usp=sharing&resourcekey=0-2DuhGRK8GWe6NsP_sx9Y9A
-    miniatura: miniatures/abcblocsgrocword-codi-color.webp
-  - nom: ABCBLOCSGROCWORD CODI NUMÈRIC.pdf
-    url: https://drive.google.com/file/d/0B09QklhSdnJlbnVRa1pLSmNVUG8/view?usp=sharing&resourcekey=0-iZO8S9exKo6NCmwF6bVdTA
-    miniatura: miniatures/abcblocsgrocword-codi-numeric.webp
-  - nom: ABCBLOCSGROCWORD.docx
-    url: https://drive.google.com/file/d/0B09QklhSdnJldnNqa3FzeUk0aVE/view?usp=sharing&resourcekey=0-FHSfj0zuR1McuRvb5VdZFw
-    miniatura: miniatures/abcblocsgrocword.webp
-  - nom: AEIOU amb números - HOR.docx
-    url: https://drive.google.com/file/d/0B09QklhSdnJlUW5CTS1nQ1NDNVk/view?usp=sharing&resourcekey=0-ocrDbliRCTzAHy455dfaRA
-    miniatura: miniatures/aeiou-amb-numeros-hor.webp
-  - nom: AEIOU.pdf
-    url: https://drive.google.com/file/d/0B09QklhSdnJlN2o4V1pYdUFWRGM/view?usp=sharing&resourcekey=0-NbTwi8e_LR7aPXKZ-rhCig
-    miniatura: miniatures/aeiou.webp
-  - nom: Alfabètic codificat 2 dígits codi inclòs.pdf
-    url: https://drive.google.com/file/d/0B09QklhSdnJldUhqZC11Q3FSTFE/view?usp=sharing&resourcekey=0-lteUHQzBLLD_r3tpcbbAGw
-    miniatura: miniatures/alfabetic-codificat-2-digits-codi-inclos.webp
-  - nom: ETRAN Alfabetic codi color 9x9.docx
-    url: https://drive.google.com/file/d/0B09QklhSdnJlOThIUWZQb1oyWTA/view?usp=sharing&resourcekey=0-R8FAyUn8i-M8Vrr8kJcIMw
-    miniatura: miniatures/etran-alfabetic-codi-color-9x9.webp
-  - nom: ETRAN Alfabètic amb Codi de COLOR.xls
-    url: https://drive.google.com/file/d/0B09QklhSdnJlVGF2S1FBaEtmZVk/view?usp=sharing&resourcekey=0-clJbPZvef1v68cCvPo-Vhg
-    miniatura: miniatures/etran-alfabetic-amb-codi-de-color.webp
-  - nom: Etran Alfabètic per passos - 7 pàgines.pdf
-    url: https://drive.google.com/file/d/0B09QklhSdnJlMFNGZHR3Qlc1X2c/view?usp=sharing&resourcekey=0-CIH7fuJChwKiYSNYuC5kgQ
-    miniatura: miniatures/etran-alfabetic-per-passos-7-pagines.webp
-  - nom: Etran Alfabètic per passos-color - 7 pàgines V2.docx
-    url: https://drive.google.com/file/d/1UW1omO1XB6uauZJst74oYHygpuZ8YIgs/view?usp=sharing
-    miniatura: miniatures/etran-alfabetic-per-passos-color-7-pagines-v2.webp
-  - nom: EtranAlfabAmbCodiDeNums.pdf
-    url: https://drive.google.com/file/d/0B09QklhSdnJlMmU5cWpyeVNRWjA/view?usp=sharing&resourcekey=0-XxIISjztKsGsauZ2MpulqA
-    miniatura: miniatures/etranalfabambcodidenums.webp
-  - nom: FRASES CODI ULLS CASTELLÀ.xls
-    url: https://drive.google.com/file/d/0B09QklhSdnJlMlYwcW9JNXYwa0k/view?usp=sharing&resourcekey=0-uHPw4snODqgRReu4pHZrww
-    miniatura: miniatures/frases-codi-ulls-castella.webp
-  - nom: FRASES CODI ULLS CATALÀ.xls
-    url: https://drive.google.com/file/d/0B09QklhSdnJlQlBLbGlpaUZLa0E/view?usp=sharing&resourcekey=0-xClBjRRcF7raxrju_ET0zw
-    miniatura: miniatures/frases-codi-ulls-catala.webp
-  - nom: Frases predefinides.doc
-    url: https://drive.google.com/file/d/0B09QklhSdnJlRk4tcFdEdGtJZ1U/view?usp=sharing&resourcekey=0-Cd0QDX7e-dwlIsj3wwVZ_Q
-    miniatura: miniatures/frasespreestorades.webp
-  - nom: QWERTY INDICACIÓ DIRECTA GROC AMB NUMEROS.doc
-    url: https://drive.google.com/file/d/0B09QklhSdnJldThNd1FsN2JhSnc/view?usp=sharing&resourcekey=0-0J8Uj0HqVRoNBUvwtuWAaw
-    miniatura: miniatures/qwerty-indicacio-directa-groc-amb-numeros.webp
-  - nom: Speakbook_cat.docx
-    url: https://drive.google.com/file/d/1wALxHQ15eLE6BKR5ZZK6pNavJHjV68gd/view?usp=sharing
-    miniatura: miniatures/speakbook-cat.webp
-  carpeta_drive: https://drive.google.com/drive/folders/0B09QklhSdnJlQXFyYjJWX2poQjg
+  - nom: QWERTY board
+    nota: Direct pointing; also partner-assisted scanning
+    url: /assets/docs/plafons-alfabetics/plafo-qwerty.pdf
+    editable: /assets/docs/plafons-alfabetics/plafo-qwerty.pptx
+    miniatura: miniatures/plafons-plafo-qwerty.webp
+- tipus: text
+  text: '## Partner-assisted scanning
+
+
+    The communication partner goes through the options, pointing to them or saying them aloud, and the person signals “yes” when the partner reaches the one they want.'
+- tipus: descarregues
+  fitxers:
+  - nom: AEIOU board
+    nota: Partner-assisted scanning; also direct pointing
+    url: /assets/docs/plafons-alfabetics/plafo-aeiou.pdf
+    editable: /assets/docs/plafons-alfabetics/plafo-aeiou.pptx
+    miniatura: miniatures/plafons-plafo-aeiou.webp
+  - nom: AEIOU board with numbers
+    nota: Partner-assisted scanning; also direct pointing
+    url: /assets/docs/plafons-alfabetics/plafo-aeiou-numeros.pdf
+    editable: /assets/docs/plafons-alfabetics/plafo-aeiou-numeros.pptx
+    miniatura: miniatures/plafons-plafo-aeiou-numeros.webp
+  - nom: Eye-code phrases, in Catalan
+    nota: Partner-assisted scanning; also eye gaze and direct pointing
+    url: /assets/docs/plafons-alfabetics/frases-codi-ulls-catala.pdf
+    editable: /assets/docs/plafons-alfabetics/frases-codi-ulls-catala.pptx
+    miniatura: miniatures/plafons-frases-codi-ulls-catala.webp
+  - nom: Eye-code phrases, in Spanish
+    nota: Partner-assisted scanning; also eye gaze and direct pointing
+    url: /assets/docs/plafons-alfabetics/frases-codi-ulls-castella.pdf
+    editable: /assets/docs/plafons-alfabetics/frases-codi-ulls-castella.pptx
+    miniatura: miniatures/plafons-frases-codi-ulls-castella.webp
+  - nom: Ready-made phrases
+    nota: Partner-assisted scanning; also direct pointing
+    url: /assets/docs/plafons-alfabetics/frases-predefinides.pdf
+    editable: /assets/docs/plafons-alfabetics/frases-predefinides.pptx
+    miniatura: miniatures/plafons-frases-predefinides.webp
+- tipus: text
+  text: '## Eye gaze and scanning
+
+
+    The person looks at a block and the partner goes through its letters.'
+- tipus: descarregues
+  fitxers:
+  - nom: Block board
+    nota: Eye gaze and partner-assisted scanning; also direct pointing
+    url: /assets/docs/plafons-alfabetics/plafo-blocs.pdf
+    editable: /assets/docs/plafons-alfabetics/plafo-blocs.pptx
+    miniatura: miniatures/plafons-plafo-blocs.webp
+  - nom: Block board with numbers
+    nota: Eye gaze and partner-assisted scanning; also direct pointing
+    url: /assets/docs/plafons-alfabetics/plafo-blocs-numeros.pdf
+    editable: /assets/docs/plafons-alfabetics/plafo-blocs-numeros.pptx
+    miniatura: miniatures/plafons-plafo-blocs-numeros.webp
+- tipus: text
+  text: '## Coded eye gaze
+
+
+    The person selects each letter with two looks, on a single sheet. They work like a compact E-Tran.'
+- tipus: descarregues
+  fitxers:
+  - nom: Block board with colour code
+    nota: Eye gaze; also partner-assisted scanning
+    url: /assets/docs/plafons-alfabetics/plafo-blocs-codi-color.pdf
+    editable: /assets/docs/plafons-alfabetics/plafo-blocs-codi-color.pptx
+    miniatura: miniatures/plafons-plafo-blocs-codi-color.webp
+  - nom: Block board with number code
+    nota: Eye gaze; also partner-assisted scanning
+    url: /assets/docs/plafons-alfabetics/plafo-blocs-codi-numeric.pdf
+    editable: /assets/docs/plafons-alfabetics/plafo-blocs-codi-numeric.pptx
+    miniatura: miniatures/plafons-plafo-blocs-codi-numeric.webp
+  - nom: Two-digit coded board
+    nota: Eye gaze
+    url: /assets/docs/plafons-alfabetics/plafo-codificat-dos-digits.pdf
+    editable: /assets/docs/plafons-alfabetics/plafo-codificat-dos-digits.pptx
+    miniatura: miniatures/plafons-plafo-codificat-dos-digits.webp
+- tipus: text
+  text: '## E-Tran
+
+
+    The two people look at each other through a transparent panel or a booklet with a window. The first two include assembly instructions.'
+- tipus: descarregues
+  fitxers:
+  - nom: E-Tran with colour code
+    nota: Eye gaze; also partner-assisted scanning
+    url: /assets/docs/plafons-alfabetics/etran-codi-color.pdf
+    editable: /assets/docs/plafons-alfabetics/etran-codi-color.pptx
+    miniatura: miniatures/plafons-etran-codi-color.webp
+  - nom: E-Tran with number code
+    nota: Eye gaze
+    url: /assets/docs/plafons-alfabetics/etran-codi-numeric.pdf
+    editable: /assets/docs/plafons-alfabetics/etran-codi-numeric.pptx
+    miniatura: miniatures/plafons-etran-codi-numeric.webp
+  - nom: Step-by-step E-Tran
+    nota: Eye gaze; also partner-assisted scanning
+    url: /assets/docs/plafons-alfabetics/etran-per-passos.pdf
+    editable: /assets/docs/plafons-alfabetics/etran-per-passos.pptx
+    miniatura: miniatures/plafons-etran-per-passos.webp
+  - nom: Step-by-step E-Tran with colour
+    nota: Eye gaze; also partner-assisted scanning
+    url: /assets/docs/plafons-alfabetics/etran-per-passos-color.pdf
+    editable: /assets/docs/plafons-alfabetics/etran-per-passos-color.pptx
+    miniatura: miniatures/plafons-etran-per-passos-color.webp
+- tipus: text
+  text: '## Eye-gaze communication book
+
+
+    Messages and letters in a booklet with a window, selected with two looks. It is a Catalan adaptation of [Speakbook](https://acecentre.org.uk/project/speakbook), by Patrick Joyce.'
+- tipus: descarregues
+  fitxers:
+  - nom: Speakbook in Catalan
+    nota: Eye gaze
+    url: /assets/docs/plafons-alfabetics/speakbook-catala.pdf
+    editable: /assets/docs/plafons-alfabetics/speakbook-catala.pptx
+    miniatura: miniatures/plafons-speakbook-catala.webp
+- tipus: text
+  text: '## Licence
+
+
+    The UTAC boards may be copied, shared and adapted free of charge for non-commercial purposes under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en) licence. Speakbook (© 2011 Patrick Joyce) keeps the licence of the English original, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en).'
 ---

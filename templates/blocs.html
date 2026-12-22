@@ -6,10 +6,18 @@
 {% if items and items|selectattr('miniatura')|list|length == items|length %}
 <ul class="previes" role="list">
   {% for f in items %}
+  {% if f.editable %}
+  <li><div class="previa previa-doble">
+    <a class="previa-img" href="{{ link(f.url) }}" tabindex="-1" aria-hidden="true"><img src="{{ img(f.miniatura) }}" alt="" loading="lazy"></a>
+    <div class="previa-info"><h3 class="previa-nom">{{ f.nom }}</h3>{% if f.nota %}<p class="previa-nota">{{ f.nota }}</p>{% endif %}
+      <p class="previa-botons">{% for u, t in ((f.url, T.versio_pdf), (f.editable, T.versio_editable)) %}<a href="{{ link(u) }}"{% if not loop.first %} download{% endif %}>{{ icon('descarrega') }}<span>{{ t }}<span class="vh">: {{ f.nom }} ({{ file_kind(u) }})</span></span></a>{% endfor %}</p></div>
+  </div></li>
+  {% else %}
   <li><a class="previa" href="{{ link(f.url) }}">
     <span class="previa-img"><img src="{{ img(f.miniatura) }}" alt="" loading="lazy"><span class="tipus">{{ file_kind(f.nom) or T.fitxer }}</span></span>
     <span class="previa-peu">{{ icon('descarrega') }}<span class="previa-nom">{{ f.nom.rsplit('.', 1)[0] if '.' in f.nom else f.nom }}<span class="vh"> ({{ file_kind(f.nom) or T.fitxer }})</span></span></span>
   </a></li>
+  {% endif %}
   {% endfor %}
 </ul>
 {% else %}
