@@ -9,10 +9,16 @@ blocs:
     [**Exemples d''activitats amb el vocabulari CACE-UTAC**](https://www.dropbox.com/scl/fi/dmh886fz78af4c3f4ct3m/Llista-d-activitats-vocabulari-CACE.docx?rlkey=hovyzb3zxukqcwbvvtrd1mvq7&st=muybfgs8&dl=0) - En aquest document hi trobareu una llista d''activitats que es poden dur a terme per ensenyar a fer servir el lèxic d''aquest vocabulari. En cap cas s''ha d''entendre com un protocol o un mètode d''intervenció, només són algunes idees que s''hauran de seleccionar i modificar per cada persona.
 
 
-    Per aclarir qualsevol dubte que tingueu respecte a com s''instal·len o utilitzen els arxius que trobareu en aquesta pàgina podeu escriure un correu electrònic a [utac@ub.edu](mailto:utac@ub.edu) o bé [utac.sirius.dretssocials@gencat.cat](mailto:utac.sirius.dretssocials@gencat.cat).
+    Per aclarir qualsevol dubte que tingueu respecte a com s''instal·len o utilitzen els arxius que trobareu en aquesta pàgina podeu escriure un correu electrònic a [utac@ub.edu](mailto:utac@ub.edu) o bé [utac.sirius.dretssocials@gencat.cat](mailto:utac.sirius.dretssocials@gencat.cat).'
+- tipus: videos
+  videos:
+  - youtube: oG_4-xHXWio
+    text: '**Generador CACE**
 
 
-    ## Google Docs
+      Vídeo tutorial del Generador CACE, l''aplicació per crear llibres de comunicació i taulers amb el vocabulari CACE. Trobareu l''aplicació a [Programari creat amb IA](/activitats-creades-amb-ia).'
+- tipus: text
+  text: '## Google Docs
 
 
     - [CACE 2021 Català 4x5. Versió 210218. 20 Categories](https://docs.google.com/document/d/12yR9RXCVzBfio-vsSbIU38RYeZkcWZp1lEUh793Fb6E/edit?usp=sharing) - Darrera versió revisada, lèxic i categories coincidents amb la versió CACE 2021 per Grid. Pictogrames ARASAAC.

@@ -9,10 +9,16 @@ blocs:
     [**Ejemplos de actividades con el vocabulario CACE-UTAC**](https://www.dropbox.com/scl/fi/dmh886fz78af4c3f4ct3m/Llista-d-activitats-vocabulari-CACE.docx?rlkey=hovyzb3zxukqcwbvvtrd1mvq7&st=muybfgs8&dl=0) - En este documento encontraréis una lista de actividades que se pueden llevar a cabo para enseñar a usar el léxico de este vocabulario. En ningún caso debe entenderse como un protocolo o un método de intervención; solo son algunas ideas que habrá que seleccionar y modificar para cada persona.
 
 
-    Para aclarar cualquier duda que tengáis sobre cómo se instalan o utilizan los archivos que encontraréis en esta página podéis escribir un correo electrónico a [utac@ub.edu](mailto:utac@ub.edu) o bien a [utac.sirius.dretssocials@gencat.cat](mailto:utac.sirius.dretssocials@gencat.cat).
+    Para aclarar cualquier duda que tengáis sobre cómo se instalan o utilizan los archivos que encontraréis en esta página podéis escribir un correo electrónico a [utac@ub.edu](mailto:utac@ub.edu) o bien a [utac.sirius.dretssocials@gencat.cat](mailto:utac.sirius.dretssocials@gencat.cat).'
+- tipus: videos
+  videos:
+  - youtube: oG_4-xHXWio
+    text: '**Generador CACE**
 
 
-    ## Google Docs
+      Vídeo tutorial del Generador CACE, la aplicación para crear libros de comunicación y tableros con el vocabulario CACE. Encontraréis la aplicación en [Software creado con IA](/activitats-creades-amb-ia).'
+- tipus: text
+  text: '## Google Docs
 
 
     - [CACE 2021 Català 4x5. Versió 210218. 20 Categories](https://docs.google.com/document/d/12yR9RXCVzBfio-vsSbIU38RYeZkcWZp1lEUh793Fb6E/edit?usp=sharing) - Última versión revisada, léxico y categorías coincidentes con la versión CACE 2021 para Grid. Pictogramas ARASAAC.
