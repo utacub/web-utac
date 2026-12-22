@@ -35,4 +35,10 @@ blocs:
     logo: CACE-Imatges-transparent.png
     logo_alt: CACE Imatges
     text: '**[CACE Imatges](https://utacub.github.io/cace_imgs/)**: biblioteca de fotografies i dibuixos per treballar el vocabulari CACE, amb més de 4.800 imatges organitzades en 13 nivells, de paraules individuals a escenes completes. Permet cercar en català i castellà, filtrar per categoria i per nivell, fer col·leccions i afegir-hi imatges pròpies. S''instal·la com a aplicació i funciona sense connexió.'
+  - imatge: activitats-ia--generador-cace.gif
+    alt: 'Pantalles del Generador CACE: portada del llibre, pàgina d''aliments i begudes, distribució en escacs, pictogrames en línia negra, llibre bilingüe en català i anglès, tria del vocabulari, taulers d''Asterics AAC i formats d''exportació'
+    enllac: https://utacub.github.io/generadorCACE/
+    logo: Generador-CACE-transparent.png
+    logo_alt: Generador CACE
+    text: '**[Generador CACE](https://utacub.github.io/generadorCACE/)**: aplicació per crear llibres de comunicació en paper i taulers d''Asterics AAC amb el vocabulari CACE i els pictogrames d''ARASAAC. Permet triar les categories i les paraules, adaptar la graella i l''aspecte, i afegir-hi paraules i imatges pròpies. Els llibres poden ser en català, en castellà o bilingües, amb 30 llengües més (traduccions automàtiques que cal revisar), i s''exporten a PDF, PowerPoint i Word. S''instal·la com a aplicació i funciona sense connexió.'
 ---

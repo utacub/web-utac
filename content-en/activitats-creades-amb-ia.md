@@ -35,4 +35,10 @@ blocs:
     logo: CACE-Imatges-transparent.png
     logo_alt: CACE Imatges
     text: '**[CACE Imatges](https://utacub.github.io/cace_imgs/)**: a library of photos and drawings for working on CACE vocabulary, with more than 4,800 images organised into 13 levels, from single words to complete scenes. You can search in Catalan and Spanish, filter by category and level, build collections and add your own images. It can be installed as an app and works offline.'
+  - imatge: activitats-ia--generador-cace.gif
+    alt: 'Generador CACE screens in Catalan: the book cover, a food and drink page, the chequerboard layout, black line pictograms, a bilingual book in Catalan and English, vocabulary selection, Asterics AAC boards and export formats'
+    enllac: https://utacub.github.io/generadorCACE/
+    logo: Generador-CACE-transparent.png
+    logo_alt: Generador CACE
+    text: '**[Generador CACE](https://utacub.github.io/generadorCACE/)**: an app for creating paper communication books and Asterics AAC boards with the CACE vocabulary and ARASAAC pictograms. You can choose the categories and words, adapt the grid and appearance, and add your own words and images. Books can be in Catalan, in Spanish or bilingual, with 30 more languages (automatic translations that need to be checked), and can be exported to PDF, PowerPoint and Word. It can be installed as an app and works offline.'
 ---
