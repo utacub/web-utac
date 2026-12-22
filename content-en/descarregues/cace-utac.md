@@ -9,10 +9,16 @@ blocs:
     [**Sample activities with the CACE-UTAC vocabulary**](https://www.dropbox.com/scl/fi/dmh886fz78af4c3f4ct3m/Llista-d-activitats-vocabulari-CACE.docx?rlkey=hovyzb3zxukqcwbvvtrd1mvq7&st=muybfgs8&dl=0) (in Catalan) - This document contains a list of activities that can be carried out to teach the use of the words in this vocabulary. It should not be understood as a protocol or an intervention method; these are just some ideas that will need to be selected and adapted for each person.
 
 
-    If you have any questions about how to install or use the files on this page, you can email [utac@ub.edu](mailto:utac@ub.edu) or [utac.sirius.dretssocials@gencat.cat](mailto:utac.sirius.dretssocials@gencat.cat).
+    If you have any questions about how to install or use the files on this page, you can email [utac@ub.edu](mailto:utac@ub.edu) or [utac.sirius.dretssocials@gencat.cat](mailto:utac.sirius.dretssocials@gencat.cat).'
+- tipus: videos
+  videos:
+  - youtube: oG_4-xHXWio
+    text: '**Generador CACE**
 
 
-    ## Google Docs
+      Video tutorial for Generador CACE, the app for creating communication books and boards with the CACE vocabulary. You can find the app in [Software created with AI](/activitats-creades-amb-ia).'
+- tipus: text
+  text: '## Google Docs
 
 
     - [CACE 2021 Català 4x5. Versió 210218. 20 Categories](https://docs.google.com/document/d/12yR9RXCVzBfio-vsSbIU38RYeZkcWZp1lEUh793Fb6E/edit?usp=sharing) - Latest revised version; words and categories match the CACE 2021 version for Grid. ARASAAC symbols.
