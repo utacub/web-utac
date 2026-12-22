@@ -167,6 +167,12 @@ def file_kind(name):
 
 
 PLATAFORMES = {'iphone': 'iPhone', 'ipad': 'iPad', 'android': 'Android', 'windows': 'Windows', 'mac': 'Mac', 'linux': 'Linux'}
+# Opcions del desplegable de dispositius de la taula (iOS inclou iPhone i iPad)
+FILTRE_DISPOSITIUS = {'ios': {'nom': 'iOS', 'plataformes': ['iphone', 'ipad']}, 'android': {'nom': 'Android', 'plataformes': ['android']}}
+
+
+def filtres_app(app):
+    return [k for k, f in FILTRE_DISPOSITIUS.items() if set(f['plataformes']) & set(app.get('plataformes') or [])]
 
 
 def valor_app(app, columna, taula):
@@ -187,7 +193,7 @@ def data_llegible(d):
 
 env = Environment(loader=FileSystemLoader(os.path.join(ROOT, 'templates')), autoescape=select_autoescape(['html']))
 env.globals.update(SITE=SITE, MENU=MENU, ICONS=ICONS, PREVIEW=PREVIEW, file_kind=file_kind, IDIOMES=IDIOMES,
-                   APPS=APPS, PLATAFORMES=PLATAFORMES, valor_app=valor_app, data_llegible=data_llegible)
+                   APPS=APPS, PLATAFORMES=PLATAFORMES, FILTRE_DISPOSITIUS=FILTRE_DISPOSITIUS, filtres_app=filtres_app, valor_app=valor_app, data_llegible=data_llegible)
 
 
 def make_titol(lang):

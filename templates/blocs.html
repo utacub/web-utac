@@ -49,7 +49,7 @@
   </div>
   <div class="comp-eines" hidden>
     <label class="comp-camp">{{ T.comp_filtra }}
-      <select class="comp-plataforma"><option value="">{{ T.comp_tots }}</option>{% for k, n in PLATAFORMES.items() %}<option value="{{ k }}">{{ n }}</option>{% endfor %}</select>
+      <select class="comp-plataforma"><option value="">{{ T.comp_tots }}</option>{% for k, f in FILTRE_DISPOSITIUS.items() %}<option value="{{ k }}">{{ f.nom }}</option>{% endfor %}</select>
     </label>
     <label class="comp-check"><input type="checkbox" class="comp-gratis"> {{ T.comp_gratis }}</label>
     <p class="comp-ajuda">{{ T.comp_compara_ajuda }}</p>
@@ -69,7 +69,7 @@
       </tr></thead>
       <tbody>
         {% for a in APPS.apps if (a.en_catala if t == 'ca' else a.en_castella) %}
-        <tr data-app="{{ a.nom }}" data-plataformes="{{ (a.plataformes or [])|join(' ') }}" data-gratuita="{{ 1 if a.gratuita else 0 }}">
+        <tr data-app="{{ a.nom }}" data-plataformes="{{ filtres_app(a)|join(' ') }}" data-gratuita="{{ 1 if a.gratuita else 0 }}">
           <th scope="row">
             {% if a.icona %}<img src="{{ img(a.icona) }}" alt="" width="56" height="56">{% else %}<span class="comp-inicial" aria-hidden="true">{{ a.nom[0] }}</span>{% endif %}
             <a href="{{ link(a.url) }}">{{ a.nom }}</a>
