@@ -12,7 +12,7 @@ blocs:
     Per aclarir qualsevol dubte que tingueu respecte a com s''instal·len o utilitzen els arxius que trobareu en aquesta pàgina podeu escriure un correu electrònic a [utac@ub.edu](mailto:utac@ub.edu) o bé [utac.sirius.dretssocials@gencat.cat](mailto:utac.sirius.dretssocials@gencat.cat).'
 - tipus: videos
   videos:
-  - youtube: oG_4-xHXWio
+  - youtube: c6hOWEB6I84
     text: '**Generador CACE**
 
 
