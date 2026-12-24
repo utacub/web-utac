@@ -125,4 +125,12 @@ blocs:
 
 
     - [UTAC-CACE versión para Boardmaker en catalán](https://www.dropbox.com/s/jykbr4vhjky2823/UTAC-CACE%20BM%20CATAL%C3%80%20090427.zip?dl=0) — REQUIERE EL PROGRAMA COMERCIAL "BOARDMAKER". Versión 090427 para Boardmaker en catalán y con pictogramas SPC del UTAC-CACE. Los tableros están comprimidos en un ZIP; solo hay que descomprimirlos y abrirlos desde el programa.'
+- tipus: text
+  text: '## Licencia
+
+
+    El vocabulario CACE-UTAC, de la UTAC (Unitat de Tècniques Augmentatives de Comunicació), se puede copiar, compartir y adaptar gratuitamente, sin fines comerciales, con la licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es): hay que citar la autoría, indicar si se han hecho cambios y compartir las adaptaciones con la misma licencia.
+
+
+    La licencia no incluye los materiales de terceros, que mantienen sus propias condiciones de uso: los pictogramas de ARASAAC, los símbolos Widgit y SPC, y los símbolos y programas de cada fabricante.'
 ---
