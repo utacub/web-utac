@@ -187,13 +187,19 @@ def valor_app(app, columna, taula):
     return {'valor': 'pendent'}
 
 
+def compte_apps(url):
+    """Quantes apps hi ha a la pàgina d'una «carpeta» (les fitxes de captures que porten fora del web)."""
+    pagina = PAGES.get(unquote(url or '').rstrip('/')) or {}
+    return sum((f.get('enllac') or '').startswith('http') for b in pagina.get('blocs') or [] if b.get('format') == 'captures' for f in b.get('fitxes') or [])
+
+
 def data_llegible(d):
     return '/'.join(reversed(str(d or '').split('-')))
 
 
 env = Environment(loader=FileSystemLoader(os.path.join(ROOT, 'templates')), autoescape=select_autoescape(['html']))
 env.globals.update(SITE=SITE, MENU=MENU, ICONS=ICONS, PREVIEW=PREVIEW, file_kind=file_kind, IDIOMES=IDIOMES,
-                   APPS=APPS, PLATAFORMES=PLATAFORMES, FILTRE_DISPOSITIUS=FILTRE_DISPOSITIUS, filtres_app=filtres_app, valor_app=valor_app, data_llegible=data_llegible)
+                   APPS=APPS, PLATAFORMES=PLATAFORMES, FILTRE_DISPOSITIUS=FILTRE_DISPOSITIUS, filtres_app=filtres_app, valor_app=valor_app, data_llegible=data_llegible, compte_apps=compte_apps)
 
 
 def make_titol(lang):

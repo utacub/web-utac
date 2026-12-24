@@ -121,10 +121,14 @@
 {% elif b.tipus == 'fitxes' %}
 <ul class="fitxes{% if b.format in ('icones', 'captures') %} fitxes-{{ b.format }}{% endif %}" role="list">
   {% for f in b.fitxes %}
-  <li class="fitxa">
-    {%- set nova = b.format == 'captures' and (f.enllac or '').startswith('http') %}
+  {%- set nova = b.format == 'captures' and (f.enllac or '').startswith('http') %}
+  {%- set dins = compte_apps(f.enllac) if b.format == 'captures' and not nova else 0 %}
+  <li class="fitxa{% if dins %} fitxa-carpeta{% endif %}">
     <div class="fitxa-img">{% if f.enllac %}<a href="{{ link(f.enllac) }}" tabindex="-1"{% if nova %} target="_blank" rel="noopener"{% endif %}>{% endif %}<img src="{{ img(f.imatge) }}" alt="{{ f.alt }}" loading="lazy">{% if f.enllac %}</a>{% endif %}</div>
-    <div class="fitxa-text">{% if f.logo %}<a class="fitxa-logo" href="{{ link(f.enllac) }}"{% if nova %} target="_blank" rel="noopener"{% endif %}><img src="{{ img(f.logo) }}" alt="{{ f.logo_alt }}" height="48" style="height:48px;width:auto;max-width:100%;display:block" loading="lazy">{% if f.logo_sufix %}<span class="fitxa-logo-sufix" aria-hidden="true">{{ f.logo_sufix }}</span>{% endif %}</a>{% endif %}{% if nova %}{{ md(f.text)|replace('<a href="http', '<a target="_blank" rel="noopener" href="http')|safe }}{% else %}{{ md(f.text)|safe }}{% endif %}{% if f.descarrega %}
+    {% if dins %}<a class="fitxa-accio" href="{{ link(f.enllac) }}" tabindex="-1">{{ icon('carpeta') }}<span>{{ T.fitxa_carpeta }} · {{ dins }} {{ T.comp_apps }}</span>{{ icon('fletxa') }}</a>
+    {% elif nova %}<a class="fitxa-accio" href="{{ link(f.enllac) }}" tabindex="-1" target="_blank" rel="noopener"><span>{{ T.fitxa_obre_app }}</span>{{ icon('obre') }}</a>
+    {% endif %}<div class="fitxa-text">{% if f.logo %}<a class="fitxa-logo" href="{{ link(f.enllac) }}"{% if nova %} target="_blank" rel="noopener"{% endif %}><img src="{{ img(f.logo) }}" alt="{{ f.logo_alt }}" height="48" style="height:48px;width:auto;max-width:100%;display:block" loading="lazy">{% if f.logo_sufix %}<span class="fitxa-logo-sufix" aria-hidden="true">{{ f.logo_sufix }}</span>{% endif %}</a>{% endif %}{% if nova %}{{ md(f.text)|replace('<a href="http', '<a target="_blank" rel="noopener" href="http')|safe }}{% else %}{{ md(f.text)|safe }}{% endif %}{% if f.mes %}
+      <details class="fitxa-mes"><summary>{{ T.fitxa_mes }}{% if f.logo_alt %}<span class="vh">: {{ f.logo_alt }}</span>{% endif %}</summary>{{ md(f.mes)|safe }}</details>{% endif %}{% if f.descarrega %}
       <a class="boto-descarrega" href="{{ link(f.descarrega) }}" download>{{ icon('descarrega') }}<span>{{ T.descarrega_html }}</span></a>{% endif %}</div>
   </li>
   {% endfor %}

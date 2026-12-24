@@ -110,6 +110,10 @@ content:
                   - name: text
                     label: Text
                     component: text_ric
+                  - name: mes
+                    label: Més informació (opcional)
+                    description: Text que queda plegat sota «Més informació», perquè la fitxa sigui petita.
+                    component: text_ric
                   - name: descarrega
                     label: Fitxer per descarregar (opcional)
                     description: Si s'omple, sota el text apareix un botó de descàrrega.
@@ -551,6 +555,10 @@ content:
                   - name: text
                     label: Text
                     component: text_ric
+                  - name: mes
+                    label: Més informació (opcional)
+                    description: Text que queda plegat sota «Més informació», perquè la fitxa sigui petita.
+                    component: text_ric
                   - name: descarrega
                     label: Fitxer per descarregar (opcional)
                     description: Si s'omple, sota el text apareix un botó de descàrrega.
@@ -814,6 +822,10 @@ content:
                     type: string
                   - name: text
                     label: Text
+                    component: text_ric
+                  - name: mes
+                    label: Més informació (opcional)
+                    description: Text que queda plegat sota «Més informació», perquè la fitxa sigui petita.
                     component: text_ric
                   - name: descarrega
                     label: Fitxer per descarregar (opcional)
