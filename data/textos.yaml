@@ -218,3 +218,15 @@ comp_versio:
   ca: Darrera versió
   es: Última versión
   en: Latest version
+fitxa_carpeta:
+  ca: Carpeta
+  es: Carpeta
+  en: Folder
+fitxa_obre_app:
+  ca: Obre l'app
+  es: Abrir la app
+  en: Open the app
+fitxa_mes:
+  ca: Més informació
+  es: Más información
+  en: More information

@@ -7,6 +7,7 @@ Codi i contingut del web de la Unitat de Tècniques Augmentatives de Comunicaci�
 - `data/` — menú (`menu.yaml`, amb els noms en els tres idiomes), dades generals (`site.yaml`), textos fixos de la interfície en tres idiomes (`textos.yaml`), icones.
 - `data/apps.yaml` — taula comparativa d'apps (columnes, apps, valors en els tres idiomes, fonts i data de revisió); es mostra amb el bloc `comparativa`.
 - `assets/` — imatges, full d’estil, JavaScript i documents per descarregar (`assets/docs/`; els plafons alfabètics hi tenen versió PDF i editable, camps `url` i `editable` del bloc `descarregues`).
+- Fitxes amb `format: captures`: si l'enllaç porta a una pàgina del web amb apps, es mostren com a carpeta (amb el nombre d'apps, que es compta sol); si porta fora, com a app. El camp `mes` és el text plegat sota «Més informació».
 - `templates/` — plantilles HTML.
 - `build.py` — genera el web a `dist/`.
 

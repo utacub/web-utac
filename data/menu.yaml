@@ -146,6 +146,10 @@ menu:
     titol_es: LECAA
     titol_en: LECAA
     url: /activitats-creades-amb-ia/lecaa
+  - titol: Keryx
+    titol_es: Keryx
+    titol_en: Keryx
+    url: /activitats-creades-amb-ia/keryx
 - titol: Productes de suport
   titol_es: Productos de apoyo
   titol_en: Assistive products
