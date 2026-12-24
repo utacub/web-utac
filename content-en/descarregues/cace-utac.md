@@ -125,4 +125,12 @@ blocs:
 
 
     - [UTAC-CACE version for Boardmaker in Catalan](https://www.dropbox.com/s/jykbr4vhjky2823/UTAC-CACE%20BM%20CATAL%C3%80%20090427.zip?dl=0) — REQUIRES THE COMMERCIAL "BOARDMAKER" SOFTWARE. Version 090427 for Boardmaker in Catalan, with PCS symbols from UTAC-CACE. The boards are compressed in a ZIP; just unzip them and open them from the program.'
+- tipus: text
+  text: '## Licence
+
+
+    The CACE-UTAC vocabulary, by UTAC (Unitat de Tècniques Augmentatives de Comunicació), may be copied, shared and adapted free of charge for non-commercial purposes under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en) licence: you must credit the authorship, indicate any changes and share adaptations under the same licence.
+
+
+    The licence does not cover third-party materials, which keep their own terms of use: ARASAAC pictograms, Widgit and PCS symbols, and each manufacturer’s symbols and software.'
 ---
