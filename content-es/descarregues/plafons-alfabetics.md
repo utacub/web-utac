@@ -3,15 +3,20 @@ titol: Tableros alfabéticos
 ordre: 11
 blocs:
 - tipus: text
-  text: 'Tableros para imprimir, agrupados según la forma de acceso. Algunos se pueden usar de varias maneras: lo encontraréis indicado debajo de cada uno. Cada archivo empieza con un breve texto que explica cómo se usa el tablero. Podéis descargarlo en PDF, listo para imprimir, o en PowerPoint, para adaptarlo a cada persona. Los documentos están en catalán, excepto las frases en castellano, que tienen las instrucciones en catalán.
+  text: 'Tableros para imprimir, agrupados según la forma de acceso. Algunos se pueden usar de varias maneras: lo encontraréis indicado debajo de cada uno. Cada archivo empieza con un breve texto que explica cómo se usa el tablero. Podéis descargarlo en PDF, listo para imprimir, o en PowerPoint, para adaptarlo a cada persona. Los documentos están en catalán, excepto las frases y el tablero AEIOU con números en castellano, que tienen las instrucciones en catalán.
 
 
     Para aclarar cualquier duda que tengáis sobre cómo se instalan o utilizan los archivos que encontraréis en esta página podéis escribir un correo electrónico a [utac@ub.edu](mailto:utac@ub.edu) o bien a [utac.sirius.dretssocials@gencat.cat](mailto:utac.sirius.dretssocials@gencat.cat).'
 - tipus: text
-  text: '## Indicación directa
+  text: '## Indicación directa y/o barrido asistido
 
 
-    La persona señala las letras con el dedo, la mano o un puntero.'
+    Se pueden usar de las dos maneras.
+
+
+    - **Indicación directa:** la persona señala las letras o las frases con el dedo, la mano o un puntero.
+
+    - **Barrido asistido:** el interlocutor recorre las opciones, señalándolas o diciéndolas en voz alta, y la persona hace la señal de «sí» cuando llega a la que quiere.'
 - tipus: descarregues
   fitxers:
   - nom: Tablero QWERTY
@@ -19,29 +24,27 @@ blocs:
     url: /assets/docs/plafons-alfabetics/plafo-qwerty.pdf
     editable: /assets/docs/plafons-alfabetics/plafo-qwerty.pptx
     miniatura: miniatures/plafons-plafo-qwerty.webp
-- tipus: text
-  text: '## Barrido asistido
-
-
-    El interlocutor recorre las opciones, señalándolas o diciéndolas en voz alta, y la persona hace la señal de «sí» cuando llega a la que quiere.'
-- tipus: descarregues
-  fitxers:
   - nom: Tablero AEIOU
     nota: Barrido asistido; también con indicación directa
     url: /assets/docs/plafons-alfabetics/plafo-aeiou.pdf
     editable: /assets/docs/plafons-alfabetics/plafo-aeiou.pptx
     miniatura: miniatures/plafons-plafo-aeiou.webp
-  - nom: Tablero AEIOU con números
+  - nom: Tablero AEIOU con números, en catalán
+    nota: Barrido asistido; también con indicación directa
+    url: /assets/docs/plafons-alfabetics/plafo-aeiou-numeros-catala.pdf
+    editable: /assets/docs/plafons-alfabetics/plafo-aeiou-numeros-catala.pptx
+    miniatura: miniatures/plafons-plafo-aeiou-numeros-catala.webp
+  - nom: Tablero AEIOU con números, en castellano
     nota: Barrido asistido; también con indicación directa
     url: /assets/docs/plafons-alfabetics/plafo-aeiou-numeros.pdf
     editable: /assets/docs/plafons-alfabetics/plafo-aeiou-numeros.pptx
     miniatura: miniatures/plafons-plafo-aeiou-numeros.webp
-  - nom: Frases con código de ojos, en catalán
+  - nom: Frases con barrido asistido, en catalán
     nota: Barrido asistido; también con mirada y indicación directa
     url: /assets/docs/plafons-alfabetics/frases-codi-ulls-catala.pdf
     editable: /assets/docs/plafons-alfabetics/frases-codi-ulls-catala.pptx
     miniatura: miniatures/plafons-frases-codi-ulls-catala.webp
-  - nom: Frases con código de ojos, en castellano
+  - nom: Frases con barrido asistido, en castellano
     nota: Barrido asistido; también con mirada y indicación directa
     url: /assets/docs/plafons-alfabetics/frases-codi-ulls-castella.pdf
     editable: /assets/docs/plafons-alfabetics/frases-codi-ulls-castella.pptx

@@ -3,15 +3,20 @@ titol: Alphabet boards
 ordre: 11
 blocs:
 - tipus: text
-  text: 'Boards to print, grouped by access method. Some can be used in several ways, as noted under each one. Every file starts with a short text explaining how to use the board. You can download it as a PDF, ready to print, or as a PowerPoint file, to adapt it to each person. The documents are in Catalan, except for the Spanish phrases, whose instructions are in Catalan.
+  text: 'Boards to print, grouped by access method. Some can be used in several ways, as noted under each one. Every file starts with a short text explaining how to use the board. You can download it as a PDF, ready to print, or as a PowerPoint file, to adapt it to each person. The documents are in Catalan, except for the Spanish phrases and the Spanish AEIOU board with numbers, whose instructions are in Catalan.
 
 
     If you have any questions about how to install or use the files on this page, you can email [utac@ub.edu](mailto:utac@ub.edu) or [utac.sirius.dretssocials@gencat.cat](mailto:utac.sirius.dretssocials@gencat.cat).'
 - tipus: text
-  text: '## Direct pointing
+  text: '## Direct pointing and/or partner-assisted scanning
 
 
-    The person points to the letters with a finger, a hand or a pointer.'
+    They can be used in both ways.
+
+
+    - **Direct pointing:** the person points to the letters or phrases with a finger, a hand or a pointer.
+
+    - **Partner-assisted scanning:** the communication partner goes through the options, pointing to them or saying them aloud, and the person signals “yes” when the partner reaches the one they want.'
 - tipus: descarregues
   fitxers:
   - nom: QWERTY board
@@ -19,29 +24,27 @@ blocs:
     url: /assets/docs/plafons-alfabetics/plafo-qwerty.pdf
     editable: /assets/docs/plafons-alfabetics/plafo-qwerty.pptx
     miniatura: miniatures/plafons-plafo-qwerty.webp
-- tipus: text
-  text: '## Partner-assisted scanning
-
-
-    The communication partner goes through the options, pointing to them or saying them aloud, and the person signals “yes” when the partner reaches the one they want.'
-- tipus: descarregues
-  fitxers:
   - nom: AEIOU board
     nota: Partner-assisted scanning; also direct pointing
     url: /assets/docs/plafons-alfabetics/plafo-aeiou.pdf
     editable: /assets/docs/plafons-alfabetics/plafo-aeiou.pptx
     miniatura: miniatures/plafons-plafo-aeiou.webp
-  - nom: AEIOU board with numbers
+  - nom: AEIOU board with numbers, in Catalan
+    nota: Partner-assisted scanning; also direct pointing
+    url: /assets/docs/plafons-alfabetics/plafo-aeiou-numeros-catala.pdf
+    editable: /assets/docs/plafons-alfabetics/plafo-aeiou-numeros-catala.pptx
+    miniatura: miniatures/plafons-plafo-aeiou-numeros-catala.webp
+  - nom: AEIOU board with numbers, in Spanish
     nota: Partner-assisted scanning; also direct pointing
     url: /assets/docs/plafons-alfabetics/plafo-aeiou-numeros.pdf
     editable: /assets/docs/plafons-alfabetics/plafo-aeiou-numeros.pptx
     miniatura: miniatures/plafons-plafo-aeiou-numeros.webp
-  - nom: Eye-code phrases, in Catalan
+  - nom: Phrases with partner-assisted scanning, in Catalan
     nota: Partner-assisted scanning; also eye gaze and direct pointing
     url: /assets/docs/plafons-alfabetics/frases-codi-ulls-catala.pdf
     editable: /assets/docs/plafons-alfabetics/frases-codi-ulls-catala.pptx
     miniatura: miniatures/plafons-frases-codi-ulls-catala.webp
-  - nom: Eye-code phrases, in Spanish
+  - nom: Phrases with partner-assisted scanning, in Spanish
     nota: Partner-assisted scanning; also eye gaze and direct pointing
     url: /assets/docs/plafons-alfabetics/frases-codi-ulls-castella.pdf
     editable: /assets/docs/plafons-alfabetics/frases-codi-ulls-castella.pptx
