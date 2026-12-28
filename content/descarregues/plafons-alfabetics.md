@@ -8,10 +8,15 @@ blocs:
 
     Per aclarir qualsevol dubte que tingueu respecte a com s''instal·len o utilitzen els arxius que trobareu en aquesta pàgina podeu escriure un correu electrònic a [utac@ub.edu](mailto:utac@ub.edu) o bé [utac.sirius.dretssocials@gencat.cat](mailto:utac.sirius.dretssocials@gencat.cat).'
 - tipus: text
-  text: '## Indicació directa
+  text: '## Indicació directa i/o encercament assistit
 
 
-    La persona assenyala les lletres amb el dit, la mà o un punter.'
+    Es poden fer servir de totes dues maneres.
+
+
+    - **Indicació directa:** la persona assenyala les lletres o les frases amb el dit, la mà o un punter.
+
+    - **Encercament assistit:** l’interlocutor recorre les opcions, assenyalant-les o dient-les en veu alta, i la persona fa el senyal de «sí» quan arriba a la que vol.'
 - tipus: descarregues
   fitxers:
   - nom: Plafó QWERTY
@@ -19,29 +24,27 @@ blocs:
     url: /assets/docs/plafons-alfabetics/plafo-qwerty.pdf
     editable: /assets/docs/plafons-alfabetics/plafo-qwerty.pptx
     miniatura: miniatures/plafons-plafo-qwerty.webp
-- tipus: text
-  text: '## Encercament assistit
-
-
-    L’interlocutor recorre les opcions, assenyalant-les o dient-les en veu alta, i la persona fa el senyal de «sí» quan arriba a la que vol.'
-- tipus: descarregues
-  fitxers:
   - nom: Plafó AEIOU
     nota: Encercament assistit; també amb indicació directa
     url: /assets/docs/plafons-alfabetics/plafo-aeiou.pdf
     editable: /assets/docs/plafons-alfabetics/plafo-aeiou.pptx
     miniatura: miniatures/plafons-plafo-aeiou.webp
-  - nom: Plafó AEIOU amb números
+  - nom: Plafó AEIOU amb números, en català
+    nota: Encercament assistit; també amb indicació directa
+    url: /assets/docs/plafons-alfabetics/plafo-aeiou-numeros-catala.pdf
+    editable: /assets/docs/plafons-alfabetics/plafo-aeiou-numeros-catala.pptx
+    miniatura: miniatures/plafons-plafo-aeiou-numeros-catala.webp
+  - nom: Plafó AEIOU amb números, en castellà
     nota: Encercament assistit; també amb indicació directa
     url: /assets/docs/plafons-alfabetics/plafo-aeiou-numeros.pdf
     editable: /assets/docs/plafons-alfabetics/plafo-aeiou-numeros.pptx
     miniatura: miniatures/plafons-plafo-aeiou-numeros.webp
-  - nom: Frases amb codi d’ulls, en català
+  - nom: Frases amb encercament assistit, en català
     nota: Encercament assistit; també amb mirada i indicació directa
     url: /assets/docs/plafons-alfabetics/frases-codi-ulls-catala.pdf
     editable: /assets/docs/plafons-alfabetics/frases-codi-ulls-catala.pptx
     miniatura: miniatures/plafons-frases-codi-ulls-catala.webp
-  - nom: Frases amb codi d’ulls, en castellà
+  - nom: Frases amb encercament assistit, en castellà
     nota: Encercament assistit; també amb mirada i indicació directa
     url: /assets/docs/plafons-alfabetics/frases-codi-ulls-castella.pdf
     editable: /assets/docs/plafons-alfabetics/frases-codi-ulls-castella.pptx
