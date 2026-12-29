@@ -16,7 +16,7 @@ blocs:
     enllac: https://utacub.github.io/miraijuga2/
     text: '**[Mira i Juga 2](https://utacub.github.io/miraijuga2/)**: fifteen animated scenes for young children to learn to control the computer with the eyes. It can be played online or installed as an app and works offline.'
   - imatge: activitats-ia--miraarcade.gif
-    alt: 'Mira Arcade screens: menu with 15 games, graffiti wall, penalty kick, brick breaker, colour burst, neon bubbles and road trip'
+    alt: 'Mira Arcade screens: the home page, the menu with 15 games, graffiti wall, penalty kick, brick breaker, colour burst, neon bubbles and road trip'
     enllac: https://utacub.github.io/miraarcade/
     text: '**[Mira Arcade](https://utacub.github.io/miraarcade/)**: 15 games to practise with the eyes, organised in five levels, from discovery to strategy.'
   - imatge: activitats-ia--miraarcade2.gif
