@@ -16,7 +16,7 @@ blocs:
     enllac: https://utacub.github.io/miraijuga2/
     text: '**[Mira i Juga 2](https://utacub.github.io/miraijuga2/)**: quince escenarios animados para que niños y niñas pequeños aprendan a controlar el ordenador con la mirada. Se puede jugar en línea o instalar como aplicación y funciona sin conexión.'
   - imatge: activitats-ia--miraarcade.gif
-    alt: 'Pantallas de Mira Arcade: menú con 15 juegos, muro de grafiti, penalti, rompeladrillos, revienta colores, burbujas neón y road trip'
+    alt: 'Pantallas de Mira Arcade: la portada, el menú con 15 juegos, muro de grafiti, penalti, rompeladrillos, revienta colores, burbujas neón y road trip'
     enllac: https://utacub.github.io/miraarcade/
     text: '**[Mira Arcade](https://utacub.github.io/miraarcade/)**: 15 juegos para practicar con la mirada, organizados en cinco niveles, de descubrir a estrategia.'
   - imatge: activitats-ia--miraarcade2.gif
